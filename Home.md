@@ -59,13 +59,13 @@ This folder holds a couple of JavaScript files that associate user configuration
 
 <img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/vanilla-dir04.png" alt="directory named theme with child directory named adapt-contrib-vanilla which has five child directories named assets, fonts, js, less, and templates." align="right">Adapt employs a CSS pre-processor called [Less](http://lesscss.org/) which makes CSS more manageable by using variables and other techniques. During the build process, the Less files are transformed into CSS. Knowledge of CSS alone is often sufficient to effect significant modifications to the theme. However, that CSS knowledge is applied to Less files&mdash;there are no CSS files. Serious theme development requires knowledge of Less.  
 
-CSS provides a cascading order that determines precedence by assigning greater weight to specificity and proximity of declaration. So a rule applied broadly can be overridden by a rule that is more narrowly targeted. The organization of style rules among **Vanilla**'s less files and within less files takes a similar approach. Values for styles of broadest impact are assigned first and then reassigned element by element with increasing specificity. A new value can be introduced into the cascade to effect styling of particular levels or portions of the course. Consistent styling is maintained across the course, while allowing targeted styling.  
+CSS provides a cascading order that determines precedence by assigning greater weight to specificity and proximity of declaration. So a rule applied broadly can be overridden by a rule that is more narrowly targeted. The organization of style rules among **Vanilla**'s Less files and within Less files takes a similar approach. Values for styles of broadest impact are assigned first and then reassigned element by element with increasing specificity. A new value can be introduced into the cascade to effect styling of particular levels or portions of the course. Consistent styling is maintained across the course, while allowing targeted styling.  
 
-The *less* folder is organized in two groups: the four files (*colors.less*, *fonts.less*, *generic.less*, and *paddings.less*) and those in the *src* folder. The four files are used to assign values to less variables. The files contained in the *src* folder are where these variables are assigned to CSS styles.
+The *less* folder is organized in two groups: the four files (*colors.less*, *fonts.less*, *generic.less*, and *paddings.less*) and those in the *src* folder. The four files are used to assign values to Less variables. The files contained in the *src* folder are where these variables are assigned to CSS styles.
 
-Colors, fonts, and paddings have been singled out for variables because their values are frequently repeated throughout Vanilla's design. If Vanilla made use of a variety of border styles, it might have made sense to include a *borders.less*. The values in these files are assigned to variables which oftentimes are reassigned to other variables. Look for this second layer of assignments to reflect logical groupings of elements or categories of elements. The result is that a value changed in one place affects all the elements that use it. Let's examine `item-padding` as an example.
+Colors, fonts, and paddings have been singled out for variables because their values are frequently repeated throughout Vanilla's design. If **Vanilla** made use of a variety of border styles, it might have made sense to include a *borders.less*. The values in these files are assigned to variables which oftentimes are reassigned to other variables. Look for this second layer of assignments to reflect logical groupings of elements or categories of elements. The result is that a value changed in one place affects all the elements that use it. Let's examine `item-padding` as an example.
 
-In *paddings.less* a less variable (identified by the initial `@`) is assigned a value:  
+In *paddings.less* a Less variable (identified by the initial `@`) is assigned a value:  
 `@item-padding: 20px;`   
 Later in the same file, this variable is assigned to three groups of variables that share the same value:    
 `@item-padding-top: @item-padding;`  
@@ -105,13 +105,24 @@ The benefit of this organization is realized when you want to make a change. Let
 `@menu-block-padding-left: @item-padding;`  
 `@menu-block-padding-right: @item-padding;` 
 
-The style rules have been divided among files that are named for their target element. For example, you will find all rules for the navigation bar in *navigation.less*. This is merely organizational as all files are ultimately combined in *build/adapt/css/adapt.css*. Should your theme modifications warrant creating new variables, you can create a new *.less* file if you choose. But with a few variables, you'll find ample room in *generic.less*.
+<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/vanilla-dir05.png" alt="directory named theme with child directory named adapt-contrib-vanilla which has five child directories named assets, fonts, js, less, and templates." align="right">The style rules have been divided among files that are named for their target element. For example, you will find all rules for the navigation bar in *navigation.less*. This is merely organizational as all files are ultimately combined in *build/adapt/css/adapt.css*. Should your theme modifications warrant creating new variables, you can create a new *.less* file if you choose. But with a few variables, you'll find ample room in *generic.less*. (And *theme-extras.less* is a good place for extra classes you create.)
 <div float align=right><a href="#top">Back to Top</a></div>  
 
 ####*templates*
 
-<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/vanilla-dir05.png" alt="directory named theme with child directory named adapt-contrib-vanilla which has five child directories named assets, fonts, js, less, and templates." align="right">The *templates* folder stores files (Handlebars templates) used to generate portions the HTML for various Adapt modules such as the pages, articles, and blocks, the navigation bar, and the drawer. A subfolder named *partials* contains templates which are used by other templates throughout Adapt's plug-ins. *components.hbs* is used by all core components to deliver the display title, the body text, and the instruction. *buttons.hbs* is used by all question components to ensure common functionality. And *state.hbs* manages the feedback provided by questions through assistive technologies. 
+The *templates* folder stores files (Handlebars templates) used to generate portions the HTML for various Adapt modules such as the pages, articles, and blocks, the navigation bar, and the drawer. A subfolder named *partials* contains templates which are used by other templates throughout Adapt's plug-ins. *components.hbs* is used by all core components to deliver the display title, the body text, and the instruction. *buttons.hbs* is used by all [question components](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#question-components) to ensure common functionality. And *state.hbs* manages the feedback provided by questions through assistive technologies. 
         
+##Styling Blocks  
+
+**Vanilla** provides two methods for introducing variation into [block](https://community.adaptlearning.org/mod/page/view.php?id=20) styles. These methods are not yet available in the authoring tool. 
+
+####Divider Blocks  
+
+When using the Adapt framework as a stand-alone tool, you can invert the default style of a [block](https://community.adaptlearning.org/mod/page/view.php?id=20) by setting `_isDividerBlock` to `true`. This is done in *src/course/en/blocks.json*. Doing so applies a CSS class found in *less/src/theme-extras.less* that replaces the background with `@background-color-inverted` and the font color with `@foreground-color-inverted`.
+
+####Change the Background
+
+Variation can be introduced in the theme by changing the background color of [blocks](https://community.adaptlearning.org/mod/page/view.php?id=20). When using the Adapt framework as a stand-alone tool, you can set `_backgroundColor` to the name of a color variable defined in *less/colors.less*. Omit the initial `@` that is a part of the variable declaration. Configure this is in *src/course/en/blocks.json*. For example, `"_backgroundColor": "background-color-inverted"`.
 
 ##Limitations
  
