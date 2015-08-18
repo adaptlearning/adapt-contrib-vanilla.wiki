@@ -53,6 +53,7 @@ The relationship between **Vanilla's** properties and the way they are presented
 ####*js* 
 
 This folder holds a couple of JavaScript files that associate user configurations with theme styles. It is unlikely that a desired theme modification would necessitate a change to these files.   
+<div float align=right><a href="#top">Back to Top</a></div>  
 
 ####*less*
 
@@ -105,6 +106,7 @@ The benefit of this organization is realized when you want to make a change. Let
 `@menu-block-padding-right: @item-padding;` 
 
 The style rules have been divided among files that are named for their target element. For example, you will find all rules for the navigation bar in *navigation.less*. This is merely organizational as all files are ultimately combined in *build/adapt/css/adapt.css*. Should your theme modifications warrant creating new variables, you can create a new *.less* file if you choose. But with a few variables, you'll find ample room in *generic.less*.
+<div float align=right><a href="#top">Back to Top</a></div>  
 
 ####*templates*
 
