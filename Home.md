@@ -110,7 +110,10 @@ The style rules have been divided among files that are named for their target el
 
 #### *templates*
 
-The *templates* folder stores files ([Handlebars](http://handlebarsjs.com/) templates) used to generate portions the HTML for various Adapt modules such as the pages, articles, and blocks, the navigation bar, and the drawer. A subfolder named *partials* contains templates which are used by other templates throughout Adapt's plug-ins. *components.hbs* is used by all core components to deliver the display title, the body text, and the instruction. *buttons.hbs* is used by all [question components](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#question-components) to ensure common functionality. And *state.hbs* manages the feedback provided by questions through assistive technologies. 
+Adapt core *templates* stored in the Adapt Framework can be overridden in a theme by creating a file with the same name.
+
+The *templates* folder stores overridden files ([Handlebars](http://handlebarsjs.com/) templates) used to generate portions the HTML for various Adapt modules such as the pages, articles, and blocks, the navigation bar, and the drawer. A subfolder named *partials* contains templates which are used by other templates throughout Adapt's plug-ins. *components.hbs* is used by all core components to deliver the display title, the body text, and the instruction. *buttons.hbs* is used by all [question components](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#question-components) to ensure common functionality. And *state.hbs* manages the feedback provided by questions through assistive technologies. 
+<div float align=right><a href="#top">Back to Top</a></div>  
         
 ## Styling Blocks  
 
