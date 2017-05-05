@@ -1,4 +1,4 @@
-#Vanilla
+# Vanilla
 
 **Vanilla** is a *theme* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
 
@@ -6,7 +6,7 @@
 
 **Vanilla** provides specific values to styles, including colors, padding, margins, and assets such as fonts and background images. It was designed to be functional, minimal, and easy to modify. It is intended to be the foundation for customised themes. 
 
-##Installation
+## Installation
 
 As Adapt's *[core theme](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#components),* **Vanilla** is included with the [installation of the Adapt framework](https://github.com/adaptlearning/adapt_framework/wiki/Manual-installation-of-the-Adapt-framework#installation) and the [installation of the Adapt authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki/Installing-Adapt-Origin).
 
@@ -16,7 +16,7 @@ With the [Adapt CLI](https://github.com/cajones/adapt-cli) installed, run the fo
 
 * If **Vanilla** has been uninstalled from the Adapt authoring tool, it may be reinstalled using the [Plug-in Manager](https://github.com/adaptlearning/adapt_authoring/wiki/Plugin-Manager).  
 
-##Uninstallation  
+## Uninstallation  
 The Adapt framework and authoring tool do not allow the installation of more than one theme at a time. In order to replace **Vanilla**, it must be uninstalled.   
 * To uninstall **Vanilla** from the Adapt authoring tool, use the [Plug-in Manager](https://github.com/adaptlearning/adapt_authoring/wiki/Plugin-Manager).   
 
@@ -42,20 +42,20 @@ The relationship between **Vanilla's** properties and the way they are presented
 
 **Vanilla** complies with the file/folder [structure specified](https://github.com/adaptlearning/adapt_framework/wiki/Developers-Guide:-Theme) for Adapt themes. Of the files that are found in **Vanilla**'s root, only one impacts the visual presentation: *theme.json*. It contains pixel-widths used by Adapt to categorize screen sizes. Let's look at the purpose of the folders.  
 
-####*assets*  
+#### *assets*  
    
 <img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/vanilla-dir02.png" alt="directory named theme with child directory named adapt-contrib-vanilla which has five child directories named assets, fonts, js, less, and templates." align="right">The *assets* folder is the proper location for all media used by the theme. These are primarily images and graphics; but, if a theme required audio or video files, they would be stored here. These assets are not content-specific, since themes are intended to be applied across multiple courses. In the case of **Vanilla**, the assets include the GIF that indicates the page is loading, some JPGs used to demonstrate how to use the **Classes** property, and a couple of utility PNGs.  
 
-####*fonts*  
+#### *fonts*  
 
 **Vanilla**'s *fonts* folder does not hold files for its text font *Open Sans*. That font family is a [Google font](https://www.google.com/fonts) and is imported in *fonts.less*. The files found in this folder are various formats of an icon font that has been named *vanilla*. If you choose to include a font family rather than import it in a Less file, store it here.
 
-####*js* 
+#### *js* 
 
 This folder holds a couple of JavaScript files that associate user configurations with theme styles. It is unlikely that a desired theme modification would necessitate a change to these files.   
 <div float align=right><a href="#top">Back to Top</a></div>  
 
-####*less*
+#### *less*
 
 <img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/vanilla-dir04.png" alt="directory named theme with child directory named adapt-contrib-vanilla whose child directory named less is open showing its contents." align="right">Adapt employs a CSS pre-processor called [Less](http://lesscss.org/) which makes CSS more manageable by using variables and other techniques. During the build process, the Less files are transformed into CSS. Knowledge of CSS alone is often sufficient to effect significant modifications to the theme. However, that CSS knowledge is applied to Less files&mdash;there are no CSS files. Serious theme development requires knowledge of Less.  
 
@@ -108,22 +108,22 @@ The benefit of this organization is realized when you want to make a change. Let
 The style rules have been divided among files that are named for their target element. For example, you will find all rules for the navigation bar in *navigation.less*. This is merely organizational as all files are ultimately combined in *build/adapt/css/adapt.css*. Should your theme modifications warrant creating new variables, you can create a new *.less* file if you choose.<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/vanilla-dir05.png" alt="directory named theme with child directory named adapt-contrib-vanilla whose child directory named templates is open showing its contents." align="right"> But with a few variables, you'll find ample room in *generic.less*. (And *theme-extras.less* is a good place for extra classes you create.)
 <div float align=right><a href="#top">Back to Top</a></div>  
 
-####*templates*
+#### *templates*
 
 The *templates* folder stores files ([Handlebars](http://handlebarsjs.com/) templates) used to generate portions the HTML for various Adapt modules such as the pages, articles, and blocks, the navigation bar, and the drawer. A subfolder named *partials* contains templates which are used by other templates throughout Adapt's plug-ins. *components.hbs* is used by all core components to deliver the display title, the body text, and the instruction. *buttons.hbs* is used by all [question components](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#question-components) to ensure common functionality. And *state.hbs* manages the feedback provided by questions through assistive technologies. 
         
-##Styling Blocks  
+## Styling Blocks  
 
 **Vanilla** provides two methods for introducing variation into [block](https://community.adaptlearning.org/mod/page/view.php?id=20) styles. These methods are not yet available in the authoring tool. 
 
-####Divider Blocks  
+#### Divider Blocks  
 
 When using the Adapt framework as a stand-alone tool, you can invert the default style of a [block](https://community.adaptlearning.org/mod/page/view.php?id=20) by setting `_isDividerBlock` to `true`. This is done in *src/course/en/blocks.json*. Doing so applies a CSS class found in *less/src/theme-extras.less* that replaces the background with `@background-color-inverted` and the font color with `@foreground-color-inverted`.
 
-####Change the Background
+#### Change the Background
 
 Variation can be introduced in the theme by changing the background color of [blocks](https://community.adaptlearning.org/mod/page/view.php?id=20). When using the Adapt framework as a stand-alone tool, you can set `_backgroundColor` to the name of a color variable defined in *less/colors.less*. Omit the initial `@` that is a part of the variable declaration. Configure this is in *src/course/en/blocks.json*. For example, `"_backgroundColor": "background-color-inverted"`.
 
-##Limitations
+## Limitations
  
 No known limitations. 
