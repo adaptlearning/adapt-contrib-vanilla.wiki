@@ -32,7 +32,7 @@ This page focuses on the structure of the **Vanilla** theme and how it works wit
 
 Unlike most Adapt plug-ins, the **Vanilla** theme has no attributes that are required to be configured in the authoring tool. There are several settings that can be used to configure individual blocks. These settings have not been integrated yet into the authoring tool.
 
-The relationship between **Vanilla's** properties and the way they are presented in the authoring tool’s interface is governed by [*properties.schema*](https://github.com/adaptlearning/adapt-contrib-vanilla/blob/develop/properties.schema).  
+The relationship between **Vanilla's** properties and the way they are presented in the authoring tool’s interface is governed by [*properties.schema*](https://github.com/adaptlearning/adapt-contrib-vanilla/blob/master/properties.schema).  
 
 [To Do: Add block level configuration when it is available in the authoring tool.]
 
