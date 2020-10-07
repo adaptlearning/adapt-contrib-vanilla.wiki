@@ -1,12 +1,36 @@
 # Icons in Adapt
 
-A font set called **Vanilla** is used to display icons within Adapt and is bundled, as standard, with the **Adapt Framework**. 
+A font set called [_vanilla_](https://github.com/adaptlearning/adapt_framework/tree/master/src/core/fonts) is used to display icons within Adapt and is bundled, as standard, with the **Adapt Framework**. 
 
 An overview of all available icons can be found below:
 
 ![icons-total](https://user-images.githubusercontent.com/11569678/95186603-11495300-07c2-11eb-8b37-c4ff8e0ac816.png)
 
-## Icon Breakdown
+## Customising icons
+
+It is possible to expand upon the standard icon set by either editing existing or adding new icons. 
+
+To get started import the [_selection.json_](https://github.com/adaptlearning/adapt_framework/tree/master/src/core/fonts) file into the [Icomoon App](https://icomoon.io/app/#/select) and select 'Yes' when asked prompted to load all settings stored in the file. This will load the standard icon set into the app and pre-select them all. 
+
+### Editing existing icons
+
+With all the icons selected press the 'Generate Font' button in the lower right hand side of the screen. Selecting this button will generate the icons and show their associated content ID values. Selecting the visual representation of an icon will open an overlay where properties such as rotation, position, and size can be modified. Alternatively an icon can be replaced entirely by using the 'Replace' button. When ready select the 'Download' button to receive the modified _vanilla_ icon set. 
+
+It is highly recommended that any customisations done to the standard icon set be loaded in as a separate font as part of the theme. 
+
+### Adding new icons
+
+Ensure that any new icons being added to the icon set are saved as an `.svg` and are created using fills rather than strokes as the latter is not supported. 
+
+Select the 'Import Icons' button from the main navigation bar in the upper left hand side of the screen and choose the new icons to add to the font set. This will load the chosen icons into the apps interface, from here select the new icons and then press 'Generate Font' button in the lower right hand side of the screen. The new icons will be generated unique content ID values that continue on from the standard set. If any edits to the icons are required they can be done from this screen, otherwise select the 'Download' button to receive the modified _vanilla_ icon set. 
+
+It is highly recommended that any customisations done to the standard icon set be loaded in as a separate font as part of the theme. 
+
+## Adding a new icon font set to Adapt
+
+Coming soon. 
+
+## Icon breakdown
 
 ![icons-01](https://user-images.githubusercontent.com/11569678/95186616-15757080-07c2-11eb-98f9-b408231c861e.png)
 
