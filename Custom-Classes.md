@@ -1,5 +1,3 @@
-# Custom Classes
-
 The **Vanilla** theme comes with a host of custom classes that can be used to customise and differentiate one theme from another. 
 
 ## Content Object
