@@ -37,10 +37,10 @@ Class | Description
 `extend-content-container` | Extend width of block to 70rem (default is 1120px). 
 `remove-padding-top` / `remove-top-padding` | Removes the top padding from block. 
 `remove-padding-bottom` / `remove-bottom-padding` | Removes the bottom padding from block. 
-`reduce-padding-top` | Reduce the blocks top padding by half 
-`reduce-padding-bottom` | Reduce the blocks bottom padding by half 
-`increase-padding-top` | Double the blocks top padding 
-`increase-padding-bottom` | Double the blocks bottom padding 
+`reduce-padding-top` | Reduce the blocks top padding by half. 
+`reduce-padding-bottom` | Reduce the blocks bottom padding by half. 
+`increase-padding-top` | Double the blocks top padding. 
+`increase-padding-bottom` | Double the blocks bottom padding. 
 `block-color` | Sets up the block solid background colour mixin. Combine with one of the following classes e.g. `block-color black`. Note: the following class must be a predefined variable. Mixin can be extended to include client colours. 
 `transparent-light` | Sets the background colour of the block to transparent and changes the font colour to black. Useful for displaying text over a light background image. 
 `transparent-dark` | Sets the background colour of the block to transparent and changes the font colour to white. Useful for displaying text over a dark background image. 
@@ -55,7 +55,13 @@ Apply the following classes to the component's `_classes` property / **Classes**
 
 Class | Description 
 --- | --- 
-`invert-play-icon` | Inverts the media player play icon from white to black 
+`invert-play-icon` | Inverts the media player play icon from white to black. 
+
+### Narrative
+
+Class | Description 
+--- | --- 
+`items-are-full-width` | Increases the width of the narrative elements to 100% in desktop view.
 
 ## Component Item
 
@@ -74,4 +80,4 @@ Class | Description
 --- | --- 
 `align-image-left` | Align the hotgraphic pop up image to the left on desktop. 
 `hide-desktop-image` | Hide the hotgraphic pop up image on desktop. 
-`hide-popup-image` | Hide the hotgraphic pop up image for all screen sizes 
+`hide-popup-image` | Hide the hotgraphic pop up image for all screen sizes.
