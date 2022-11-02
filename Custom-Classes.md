@@ -41,7 +41,7 @@ Class | Description
 `reduce-padding-bottom` | Reduce the blocks bottom padding by half. 
 `increase-padding-top` | Double the blocks top padding. 
 `increase-padding-bottom` | Double the blocks bottom padding. 
-`block-color` | Sets up the block solid background colour mixin. Combine with one of the following classes e.g. `block-color black`. Note: the following class must be a predefined variable. Mixin can be extended to include client colours. 
+`bg-color` | Sets up the solid background colour mixin. Combine with one of the following classes e.g. `bg-color black`. Note: the following class must be a predefined variable. Mixin can be extended to include client colours. 
 `transparent-light` | Sets the background colour of the block to transparent and changes the font colour to black. Useful for displaying text over a light background image. 
 `transparent-dark` | Sets the background colour of the block to transparent and changes the font colour to white. Useful for displaying text over a dark background image. 
 `black` | Sets the background colour of the block to black and changes the font colour to white. 
