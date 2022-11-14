@@ -56,6 +56,8 @@ Apply the following classes to the component's `_classes` property / **Classes**
 
 ### Columns
 
+Breakpoints are assigned from the smallest screen resolution to the widest until they reach the max width value. Multiple column classes can be defined on a singular component to change the layout responsively. The column number assigned to a component is configurable and can be any number between 1 and 12. It is advisable to not exceed a combined total of 12 columns for all components within a block for each breakpoint.
+
 Class | Description 
 --- | --- 
 `col-xs-8` | On screens ranging from 0px to 520px the component fills 8 out of the 12 columns available.
