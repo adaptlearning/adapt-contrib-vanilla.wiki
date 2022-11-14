@@ -1,5 +1,15 @@
 The **Vanilla** theme comes with a host of custom classes that can be used to customise and differentiate one theme from another. 
 
+## Common classes
+
+Class | Description 
+--- | ---  
+`bg-color` | Sets up the solid background colour mixin. Combine with one of the following classes e.g. `bg-color black`. Note: the following class must be a predefined variable. Mixin can be extended to include client colours. 
+`transparent-light` | Sets the background colour of the block to transparent and changes the font colour to black. Useful for displaying text over a light background image. 
+`transparent-dark` | Sets the background colour of the block to transparent and changes the font colour to white. Useful for displaying text over a dark background image. 
+`black` | Sets the background colour of the block to black and changes the font colour to white. 
+`background` | Sets the background colour of the block to use the variable `@background` (default is black) and changes the font colour to use the variable `@background-inverted` (default is white). These variables can be changed in the __colors.less_ file. 
+
 ## Content Object
 
 Apply the following classes to the content object. 
@@ -39,11 +49,6 @@ Class | Description
 `reduce-padding-bottom` | Reduce the blocks bottom padding by half. 
 `increase-padding-top` | Double the blocks top padding. 
 `increase-padding-bottom` | Double the blocks bottom padding. 
-`bg-color` | Sets up the solid background colour mixin. Combine with one of the following classes e.g. `bg-color black`. Note: the following class must be a predefined variable. Mixin can be extended to include client colours. 
-`transparent-light` | Sets the background colour of the block to transparent and changes the font colour to black. Useful for displaying text over a light background image. 
-`transparent-dark` | Sets the background colour of the block to transparent and changes the font colour to white. Useful for displaying text over a dark background image. 
-`black` | Sets the background colour of the block to black and changes the font colour to white. 
-`background` | Sets the background colour of the block to use the variable `@background` (default is black) and changes the font colour to use the variable `@background-inverted` (default is white). These variables can be changed in the __colors.less_ file. 
 
 ## Component
 
