@@ -54,6 +54,16 @@ Class | Description
 
 Apply the following classes to the component's `_classes` property / **Classes** text area.
 
+### Columns
+
+Class | Description 
+--- | --- 
+`col-xs-8` | On screens ranging from 0px to 520px the component fills 8 out of the 12 columns available.
+`col-sm-8` | On screens ranging from 520px to 760px the component fills 8 out of the 12 columns available.
+`col-md-8` | On screens ranging from 760px to 900px the component fills 8 out of the 12 columns available.
+`col-lg-8` | On screens ranging from 900px to 1440px the component fills 8 out of the 12 columns available.
+`col-xl-8` | On screens above 1440px the component fills 8 out of the 12 columns available.
+
 ### Media
 
 Class | Description 
