@@ -56,6 +56,7 @@ Apply the following classes to the component's `_classes` property / **Classes**
 Class | Description 
 --- | --- 
 `invert-play-icon` | Inverts the media player play icon from white to black. 
+`offset-media-controls` | Offset control bar to display underneath the video element instead of overlaid. Useful for videos which contain subtitles or text within the bottom area of the video frame.
 
 ### Narrative
 
