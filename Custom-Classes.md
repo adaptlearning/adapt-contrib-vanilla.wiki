@@ -81,17 +81,9 @@ Class | Description
 
 Apply the following classes to the component item's `_classes` property / **Classes** text area.
 
-### Accordion item
-
-Class | Description 
---- | --- 
-`align-image-left` | Aligns the image to the left of the body text on desktop, defaults to underneath on smaller screens. 
-`align-image-right` | Aligns the image to the right of the body text on desktop, defaults to underneath on smaller screens. 
-
 ### Hotgraphic item
 
 Class | Description 
 --- | --- 
-`align-image-left` | Align the hotgraphic pop up image to the left on desktop. 
 `hide-desktop-image` | Hide the hotgraphic pop up image on desktop. 
 `hide-popup-image` | Hide the hotgraphic pop up image for all screen sizes.
