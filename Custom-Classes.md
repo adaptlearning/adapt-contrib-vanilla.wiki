@@ -29,9 +29,7 @@ Class | Description
 Apply the following classes to the block's `_classes` property / **Classes** text area.
 
 Class | Description 
---- | --- 
-`align-vert-center` | Aligns the blocks child components centrally on the vertical axis. 
-`align-vert-bottom` | Aligns child components to the bottom of the parent block on the vertical axis. 
+--- | ---  
 `reverse-desktop-order` | Reverses the visual layout of the components above the medium breakpoint (default is 760px). e.g. Left layout components would still render first in the DOM order but visually appear on the right-hand side above the medium breakpoint. The components would vertically stack as per the DOM order below the breakpoint. 
 `extend-container` | Extend width of block to max page width (default is 1440px). 
 `extend-content-container` | Extend width of block to 70rem (default is 1120px). 
