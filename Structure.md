@@ -64,4 +64,4 @@ File | Description
 
 ## Templates 
 
-Adapt templates stored in the Adapt Framework or associated plugins can be overridden in a theme by creating an `.hbs` file with the same name. 
+Templates stored in the Adapt Framework or associated plugins can be overridden in a theme by creating a new file within the templates folder with the same name and file format as the original. 
