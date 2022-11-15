@@ -14,15 +14,11 @@ Class | Description
 
 Apply the following classes to the content object. 
 
-### HTML
-
 The following classes target the `_htmlClasses` property / **HTML Classes** text area.
 
 Class | Description 
 --- | --- 
 `hide-nav-back-btn` | Hides the navigation back button on the page. 
-
-### Page
 
 The following classes target the `_classes` property / **Page Classes** text area.
 
