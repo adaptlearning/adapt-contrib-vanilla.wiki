@@ -35,8 +35,7 @@
   * [Trickle](https://github.com/adaptlearning/adapt-contrib-trickle/wiki)  
   * [Tutor](https://github.com/adaptlearning/adapt-contrib-tutor/wiki)    
   * Vanilla         
-    * [Wiki Home](https://github.com/adaptlearning/adapt-contrib-vanilla/wiki) 
-    * [Usage and Tips](https://github.com/adaptlearning/adapt-contrib-vanilla/wiki/Usage-and-Tips) 
+    * [Wiki Home](https://github.com/adaptlearning/adapt-contrib-vanilla/wiki)
     * [Source Code](https://github.com/adaptlearning/adapt-contrib-vanilla)     
 * [Deploying and Testing Your Adapt Course](https://github.com/adaptlearning/adapt_framework/wiki/Deploying-and-testing-your-Adapt-course)
 
