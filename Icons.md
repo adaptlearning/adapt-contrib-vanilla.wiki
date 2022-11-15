@@ -1,6 +1,6 @@
 # Icons in Adapt
 
-A font set called [_vanilla_](https://github.com/adaptlearning/adapt_framework/tree/master/src/core/fonts) is used to display icons within Adapt and is bundled, as standard, with the **Adapt Framework**. 
+A font set called [_vanilla_](https://github.com/adaptlearning/adapt-contrib-core/tree/master/fonts) is used to display icons within Adapt and is bundled, as standard, with the **Adapt Framework**. 
 
 An overview of all available icons can be found below:
 
@@ -10,7 +10,7 @@ An overview of all available icons can be found below:
 
 It is possible to expand upon the standard icon set by either editing existing or adding new icons. 
 
-To get started import the [_selection.json_](https://github.com/adaptlearning/adapt_framework/tree/master/src/core/fonts) file into the [Icomoon App](https://icomoon.io/app/#/select) and select 'Yes' when asked prompted to load all settings stored in the file. This will load the standard icon set into the app and pre-select them all. 
+To get started import the [_selection.json_](https://github.com/adaptlearning/adapt-contrib-core/tree/master/fonts) file into the [Icomoon App](https://icomoon.io/app/#/select) and select 'Yes' when asked prompted to load all settings stored in the file. This will load the standard icon set into the app and pre-select them all. 
 
 ### Editing existing icons
 
