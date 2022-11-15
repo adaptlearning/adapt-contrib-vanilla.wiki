@@ -6,7 +6,9 @@ Alongside [Custom Classes](https://github.com/adaptlearning/adapt-contrib-vanill
 
 ### Page  
 
-Apply the following settings to add, and customise, a page background image.  
+Apply the following settings to add, and customise, a page background image. 
+
+Available options for the page: 
 
 ```
 "_vanilla": {
@@ -19,6 +21,11 @@ Apply the following settings to add, and customise, a page background image.
     "_backgroundSize": "contain",
     "_backgroundRepeat": "repeat",
     "_backgroundPosition": "center center"
+  },
+  "_responsiveClasses": {
+    "_large": "class-large",
+    "_medium": "class-medium",
+    "_small": "class-small"
   }
 }
 ```
@@ -28,7 +35,9 @@ Equivalent Authoring Tool view:
 
 ### Page header  
 
-Apply the following settings to add, and customise, a page header background image or define a minimum height for the page header element.  
+Apply the following settings to add, and customise, a page header background image or define a minimum height for the page header element. 
+
+Available options for the page header: 
 
 ```
 "_vanilla": {
@@ -57,7 +66,9 @@ Equivalent Authoring Tool view:
 
 ## Articles  
 
-Apply the following settings to add, and customise, an article background image.  
+Apply the following settings to add, and customise, an article background image. 
+ 
+Available options for the article:
 
 ```
 "_vanilla": {
@@ -70,6 +81,11 @@ Apply the following settings to add, and customise, an article background image.
     "_backgroundSize": "contain",
     "_backgroundRepeat": "repeat",
     "_backgroundPosition": "center center"
+  },
+  "_responsiveClasses": {
+    "_large": "class-large",
+    "_medium": "class-medium",
+    "_small": "class-small"
   }
 }
 ```
@@ -79,7 +95,11 @@ Equivalent Authoring Tool view:
 
 ## Blocks  
 
-Apply the following settings to add, and customise, a block background image, define a minimum height for the block element or mark the block as a divider. The `_isDividerBlock` property at present adds a custom class `.is-divider-block` to the block element but there is no styling attached to this class.  
+Apply the following settings to add, and customise, a block background image, define a minimum height for the block element or mark the block as a divider. 
+
+The `_isDividerBlock` property at present adds a custom class `.is-divider-block` to the block element but there is no styling attached to this class.  
+
+Available options for the block:
 
 ```
 "_vanilla": {
@@ -98,7 +118,13 @@ Apply the following settings to add, and customise, a block background image, de
     "_medium": 400,
     "_small": 200
   },
-  "_isDividerBlock": false
+  "_responsiveClasses": {
+    "_large": "class-large",
+    "_medium": "class-medium",
+    "_small": "class-small"
+  },
+  "_isDividerBlock": false,
+  "_componentVerticalAlignment": "center"
 }
 ```
 
