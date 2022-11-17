@@ -1,31 +1,29 @@
-# JSON Config / Authoring Tool Options  
+# JSON Config and Authoring Tool Options  
 
-Alongside [Custom Classes](https://github.com/adaptlearning/adapt-contrib-vanilla/wiki/Custom-Classes) the **Vanilla** theme can support additional visual enhancements available either through manual entry via the JSON (Framework) or by configuration via the interface (Authoring Tool). These extras are entirely optional and not every property requires data.  
+Alongside [Custom Classes](https://github.com/adaptlearning/adapt-contrib-vanilla/wiki/Custom-Classes), the Vanilla theme can support visual enhancements available either through manual entry via the JSON (Framework) or by configuration via the interface (Authoring Tool). These extras are entirely optional and not every property requires data.  
 
 ## Content Object  
 
-### Page  
-
-Apply the following settings to add, and customise, a page background image. 
+### Page 
 
 Available options for the page: 
 
 ```
 "_vanilla": {
   "_backgroundImage": {
-    "_large": "course/en/images/example.jpg",
-    "_medium": "course/en/images/example.jpg",
-    "_small": "course/en/images/example.jpg"
+    "_large": "",
+    "_medium": "",
+    "_small": ""
   },
   "_backgroundStyles": {
-    "_backgroundSize": "contain",
-    "_backgroundRepeat": "repeat",
-    "_backgroundPosition": "center center"
+    "_backgroundSize": "",
+    "_backgroundRepeat": "",
+    "_backgroundPosition": ""
   },
   "_responsiveClasses": {
-    "_large": "class-large",
-    "_medium": "class-medium",
-    "_small": "class-small"
+    "_large": "",
+    "_medium": "",
+    "_small": ""
   }
 }
 ```
@@ -35,22 +33,20 @@ Equivalent Authoring Tool view:
 
 ### Page header  
 
-Apply the following settings to add, and customise, a page header background image or define a minimum height for the page header element. 
-
 Available options for the page header: 
 
 ```
 "_vanilla": {
   "_pageHeader": {
     "_backgroundImage": {
-      "_large": "course/en/images/example.jpg",
-      "_medium": "course/en/images/example.jpg",
-      "_small": "course/en/images/example.jpg"
+      "_large": "",
+      "_medium": "",
+      "_small": ""
     },
     "_backgroundStyles": {
-      "_backgroundSize": "contain",
-      "_backgroundRepeat": "repeat",
-      "_backgroundPosition": "center center"
+      "_backgroundSize": "",
+      "_backgroundRepeat": "",
+      "_backgroundPosition": ""
     },
     "_minimumHeights": {
       "_large": 600,
@@ -65,27 +61,25 @@ Equivalent Authoring Tool view:
 <img width="460" alt="02-pageHeader" src="https://user-images.githubusercontent.com/11569678/97897647-afcbc400-1d2e-11eb-9e69-4b6cb65fd5d2.png">
 
 ## Articles  
-
-Apply the following settings to add, and customise, an article background image. 
  
 Available options for the article:
 
 ```
 "_vanilla": {
   "_backgroundImage": {
-    "_large": "course/en/images/example.jpg",
-    "_medium": "course/en/images/example.jpg",
-    "_small": "course/en/images/example.jpg"
+    "_large": "",
+    "_medium": "",
+    "_small": ""
   },
   "_backgroundStyles": {
-    "_backgroundSize": "contain",
-    "_backgroundRepeat": "repeat",
-    "_backgroundPosition": "center center"
+    "_backgroundSize": "",
+    "_backgroundRepeat": "",
+    "_backgroundPosition": ""
   },
   "_responsiveClasses": {
-    "_large": "class-large",
-    "_medium": "class-medium",
-    "_small": "class-small"
+    "_large": "",
+    "_medium": "",
+    "_small": ""
   }
 }
 ```
@@ -95,23 +89,19 @@ Equivalent Authoring Tool view:
 
 ## Blocks  
 
-Apply the following settings to add, and customise, a block background image, define a minimum height for the block element or mark the block as a divider. 
-
-The `_isDividerBlock` property at present adds a custom class `.is-divider-block` to the block element but there is no styling attached to this class.  
-
 Available options for the block:
 
 ```
 "_vanilla": {
   "_backgroundImage": {
-    "_large": "course/en/images/example.jpg",
-    "_medium": "course/en/images/example.jpg",
-    "_small": "course/en/images/example.jpg"
+    "_large": "",
+    "_medium": "",
+    "_small": ""
   },
   "_backgroundStyles": {
-    "_backgroundSize": "contain",
-    "_backgroundRepeat": "repeat",
-    "_backgroundPosition": "center center"
+    "_backgroundSize": "",
+    "_backgroundRepeat": "",
+    "_backgroundPosition": ""
   },
   "_minimumHeights": {
     "_large": 600,
@@ -119,12 +109,12 @@ Available options for the block:
     "_small": 200
   },
   "_responsiveClasses": {
-    "_large": "class-large",
-    "_medium": "class-medium",
-    "_small": "class-small"
+    "_large": "",
+    "_medium": "",
+    "_small": ""
   },
   "_isDividerBlock": false,
-  "_componentVerticalAlignment": "center"
+  "_componentVerticalAlignment": ""
 }
 ```
 
