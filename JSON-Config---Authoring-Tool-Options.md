@@ -1,4 +1,4 @@
-# Visual Enhancements  
+# JSON Config / Authoring Tool Options  
 
 Alongside [Custom Classes](https://github.com/adaptlearning/adapt-contrib-vanilla/wiki/Custom-Classes) the **Vanilla** theme can support additional visual enhancements available either through manual entry via the JSON (Framework) or by configuration via the interface (Authoring Tool). These extras are entirely optional and not every property requires data.  
 
