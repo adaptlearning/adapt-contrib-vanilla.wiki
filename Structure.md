@@ -1,6 +1,6 @@
 # Theme structure 
 
-The **Vanilla** theme is broken down into separate folders each fulfilling a desired role. 
+The Vanilla theme is broken down into separate folders each fulfilling a desired role. 
 
 Folder | Description 
 --- | --- 
@@ -16,7 +16,7 @@ The assets folder is the proper location for all media used by the theme. These 
 
 ## Fonts 
 
-The standard font in the **Vanilla** theme is _Open Sans_, a Google font, and imported in __font-config.less_. If an alternative font is required please update the import reference or add the custom font files into this folder and use `@font-face` to refer to these fonts. 
+The standard font in the Vanilla theme is Open Sans, a Google font, and imported in `_font-config.less`. If an alternative font is required please update the import reference or add the custom font files into this folder and use `@font-face` to refer to these fonts. 
 
 ## JS 
 
@@ -35,7 +35,7 @@ Folder | Description
 
 ### _defaults 
 
-The defaults folder holds the top level configuration files for the **Vanilla** theme. The theme's colours, font family, size, weight and line height, as well as item and button spacing. 
+The defaults folder holds the top level configuration files for the Vanilla theme. The theme's colours, font styles, container and item spacing, and prebuilt animation are defined here. 
 
 File | Description 
 --- | --- 
@@ -48,11 +48,11 @@ File | Description
 
 ### core 
 
-Contains the **Vanilla** styling for the core Adapt elements such as **Navigation**, **Page**, **Drawer**, and **Notify**. 
+Contains the Vanilla styling for the core Adapt elements such as **Navigation**, **Page**, **Drawer**, and **Notify**. 
 
 ### plugins 
 
-Contains the **Vanilla** styling for the core Adapt plugins such as **Accordion**, **BoxMenu**, **MCQ**, and **Resources**. 
+Contains the Vanilla styling for the core Adapt plugins such as **Accordion**, **BoxMenu**, **MCQ**, and **Resources**. 
 
 ### project 
 
