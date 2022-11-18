@@ -1,16 +1,18 @@
 # Custom Classes
 
-The **Vanilla** theme comes with a host of custom classes that can be used to customise and differentiate one theme from another. 
+The Vanilla theme comes with a host of custom classes that can be used to customise and differentiate one theme from another. 
 
-## Common classes
+## Global common classes
 
-Class | Description 
---- | ---  
-`bg-color` | Sets up the solid background colour mixin. Combine with one of the following classes e.g. `bg-color black`. Note: the following class must be a predefined variable. Mixin can be extended to include client colours. 
-`transparent-light` | Sets the background colour of the block to transparent and changes the font colour to black. Useful for displaying text over a light background image. 
-`transparent-dark` | Sets the background colour of the block to transparent and changes the font colour to white. Useful for displaying text over a dark background image. 
-`black` | Sets the background colour of the block to black and changes the font colour to white. 
-`background` | Sets the background colour of the block to use the variable `@background` (default is black) and changes the font colour to use the variable `@background-inverted` (default is white). These variables can be changed in the __colors.less_ file. 
+The following classes can be applied to content objects, articles, blocks, and components.
+
+Base class | Optional classes | Description 
+--- | --- | ---
+`bg-color` | &nbsp; | The first class of two required to apply a solid background colour to the targeted element. Combine with one of the optional classes to apply the respective background colour e.g. `bg-color black` or `bg-color background`. Note: the optional class must be a predefined variable.<br><br>The `bg-color` mixin can be extended to include custom colours by adding another entry [here](https://github.com/adaptlearning/adapt-contrib-vanilla/blob/master/less/project/theme-extras.less#L220).
+&nbsp; | `transparent-light` | Sets the background colour of the block to transparent and changes the font colour to black. Useful for displaying text over a light background image. 
+&nbsp; | `transparent-dark` | Sets the background colour of the block to transparent and changes the font colour to white. Useful for displaying text over a dark background image. 
+&nbsp; | `black` | Sets the background colour of the block to black and changes the font colour to white. 
+&nbsp; | `background` | Sets the background colour of the block to use the variable `@background` (default is black) and changes the font colour to use the variable `@background-inverted` (default is white). These variables can be changed in the `_colors.less` file. 
 
 ## Content Object
 
@@ -26,11 +28,14 @@ The following classes target the `_classes` property / **Page Classes** text are
 
 Class | Description 
 --- | --- 
-`hide-page-header` | Hides the page header on the page 
-`header-color` | Sets up the header solid background colour mixin. Combine with one of the following classes e.g. `header-color background`. Note: the following class must be a predefined variable. Mixin can be extended to include client colours. Can be set for menu and/or page header. 
-`transparent-light` | Sets the background colour of the header to transparent and changes the font colour to `@font-color`. Useful for displaying text over a light background image. 
-`transparent-dark` | Sets the background colour of the header to transparent and changes the font colour to `@font-color-inverted`. Useful for displaying text over a dark background image. 
-`background` | Sets the background colour of the header to use the variable `@background` (default is black) and changes the font colour to use the variable `@background-inverted` (default is white). These variables can be changed in the __colors.less_ file. 
+`hide-page-header` | Hides the page header on the page.
+
+Base class | Optional classes | Description 
+--- | --- | ---
+`header-color` | &nbsp; | The first class of two required to apply a solid background colour to the page header element. Combine with one of the optional classes to apply the respective background colour e.g. `header-color background`. Note: the optional class must be a predefined variable. Can be used for both the menu and / or the page header.<br><br>The `header-color` mixin can be extended to include custom colours by adding another entry [here](https://github.com/adaptlearning/adapt-contrib-vanilla/blob/master/less/project/theme-extras.less#L24). 
+&nbsp; | `transparent-light` | Sets the background colour of the header to transparent and changes the font colour to `@font-color`. Useful for displaying text over a light background image. 
+&nbsp; | `transparent-dark` | Sets the background colour of the header to transparent and changes the font colour to `@font-color-inverted`. Useful for displaying text over a dark background image. 
+&nbsp; | `background` | Sets the background colour of the header to use the variable `@background` (default is black) and changes the font colour to use the variable `@background-inverted` (default is white). These variables can be changed in the `_colors.less` file. 
 
 ## Block
 
@@ -64,7 +69,18 @@ Class | Description
 `col-lg-8` | On screens ranging from 900px to 1440px the component fills 8 out of the 12 columns available.
 `col-xl-8` | On screens above 1440px the component fills 8 out of the 12 columns available.
 
+### Common
+
+The following classes can be used for any component.
+
+Base class | Optional classes | Description
+--- | --- | ---
+`comp-header-bg-color` | &nbsp; | The first class of two required to apply a solid background colour to the component header specifically. Combine with one of the optional classes to apply the respective background colour e.g. `comp-header-bg-color black`. Note: the optional class must be a predefined variable.<br><br>The `comp-header-bg-color` mixin can be extended to include custom colour by adding another entry [here](https://github.com/adaptlearning/adapt-contrib-vanilla/blob/master/less/project/theme-extras.less#L173)
+&nbsp; | `black` | Sets the background colour of the component header to black and changes the font colour to white. 
+
 ### Media
+
+The following custom classes are specific to the Media component.
 
 Class | Description 
 --- | --- 
@@ -72,6 +88,8 @@ Class | Description
 `offset-media-controls` | Offset control bar to display underneath the video element instead of overlaid. Useful for videos which contain subtitles or text within the bottom area of the video frame.
 
 ### Narrative
+
+The following custom classes are specific to the Narrative component.
 
 Class | Description 
 --- | --- 
@@ -83,7 +101,18 @@ Apply the following classes to the component item's `_classes` property / **Clas
 
 ### Hotgraphic item
 
+The following custom classes are specific to the items within a Hotgraphic component.
+
 Class | Description 
 --- | --- 
 `hide-desktop-image` | Hide the hotgraphic pop up image on desktop. 
 `hide-popup-image` | Hide the hotgraphic pop up image for all screen sizes.
+
+## Content
+
+The following classes should be used within the content area of a component and not target the component itself.
+
+Class | Description
+--- | ---
+`hide-on-desktop` | Wrap content with this custom class to hide content above the medium breakpoint. 
+`hide-on-mobile` | Wrap content with this custom class to hide content below the medium breakpoint. 
