@@ -1,10 +1,10 @@
 # JSON Config and Authoring Tool Options  
 
-Alongside [Custom Classes](https://github.com/adaptlearning/adapt-contrib-vanilla/wiki/Custom-Classes), the Vanilla theme can support visual enhancements available either through manual entry via the JSON (Framework) or by configuration via the interface (Authoring Tool). These extras are entirely optional and not every property requires data.  
+Alongside [Custom Classes](https://github.com/adaptlearning/adapt-contrib-vanilla/wiki/Custom-Classes), the Vanilla theme can support visual enhancements available either through manual entry via the JSON (Framework) or by configuration via the interface (Authoring Tool). These extras are entirely optional and not every property requires data. 
 
 ## Explanation
 
-`_vanilla` (object): The following attributes configure the defaults for Vanilla. These include `_backgroundImage`, `_backgroundStyles`, and `_minimumHeights`. Global attributes are available at page, article, and block level.
+`_vanilla` (object): The following attributes configure the defaults for Vanilla. These include `_backgroundImage`, `_backgroundStyles`, and `_minimumHeights`. Global attributes are available at contentObject, article, and block level.
 
 ### Global background image
 
@@ -64,6 +64,8 @@ Name | Value
 
 ## Examples 
 
+The [example.json](https://github.com/adaptlearning/adapt-contrib-vanilla/blob/master/example.json) file provides all of the configurable json properties as a blank canvas to build from in the Adapt Framework. 
+
 ### contentObjects - page
 
 Available options for the page: 
@@ -88,7 +90,8 @@ Available options for the page:
 }
 ```
 
-Equivalent Authoring Tool view:  
+Equivalent Authoring Tool view: 
+ 
 <img width="473" alt="01-page" src="https://user-images.githubusercontent.com/11569678/97897643-af332d80-1d2e-11eb-88d7-f2e51acd4acb.png">
 
 ### contentObjects - page header
@@ -117,7 +120,8 @@ Available options for the page header:
 }
 ```
 
-Equivalent Authoring Tool view:  
+Equivalent Authoring Tool view: 
+ 
 <img width="460" alt="02-pageHeader" src="https://user-images.githubusercontent.com/11569678/97897647-afcbc400-1d2e-11eb-9e69-4b6cb65fd5d2.png">
 
 ### articles  
@@ -144,7 +148,8 @@ Available options for the article:
 }
 ```
 
-Equivalent Authoring Tool view:  
+Equivalent Authoring Tool view: 
+
 <img width="472" alt="03-article" src="https://user-images.githubusercontent.com/11569678/97897649-b0645a80-1d2e-11eb-9524-68aaff055a5e.png">
 
 ### blocks  
@@ -178,5 +183,6 @@ Available options for the block:
 }
 ```
 
-Equivalent Authoring Tool view:  
+Equivalent Authoring Tool view: 
+
 <img width="471" alt="04-block" src="https://user-images.githubusercontent.com/11569678/97897652-b0645a80-1d2e-11eb-8167-397f34238478.png">
