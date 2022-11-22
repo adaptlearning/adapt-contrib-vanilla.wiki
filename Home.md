@@ -11,3 +11,4 @@ Please use the links below to jump to the relevant section.
 * [Custom classes](https://github.com/adaptlearning/adapt-contrib-vanilla/wiki/Custom-Classes)<br>
 * [Structure](https://github.com/adaptlearning/adapt-contrib-vanilla/wiki/Structure)<br>
 * [Icons](https://github.com/adaptlearning/adapt-contrib-vanilla/wiki/Icons)<br>
+* [Semantic HTML](https://github.com/adaptlearning/adapt-contrib-vanilla/wiki/Semantic-HTML)<br>
