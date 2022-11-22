@@ -44,12 +44,6 @@ Class | Description
 `reverse-desktop-order` | Reverses the visual layout of the components above the medium breakpoint (default is 760px). e.g. Left layout components would still render first in the DOM order but visually appear on the right-hand side above the medium breakpoint. The components would vertically stack as per the DOM order below the breakpoint. 
 `extend-container` | Extend width of block to max page width (default is 1440px). 
 `extend-content-container` | Extend width of block to 70rem (default is 1120px). 
-`remove-padding-top` / `remove-top-padding` | Removes the top padding from block. 
-`remove-padding-bottom` / `remove-bottom-padding` | Removes the bottom padding from block. 
-`reduce-padding-top` | Reduce the blocks top padding by half. 
-`reduce-padding-bottom` | Reduce the blocks bottom padding by half. 
-`increase-padding-top` | Double the blocks top padding. 
-`increase-padding-bottom` | Double the blocks bottom padding. 
 
 ## Component
 
