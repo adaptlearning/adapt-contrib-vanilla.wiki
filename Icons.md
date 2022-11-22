@@ -14,15 +14,17 @@ The Vanilla theme supports the addition of an inline icon within the text conten
 
 e.g.
 
-`Lorem ipsum dolor sit amet <span class='icon icon-controls-right inline-icon' aria-hidden='true'></span> consectetur adipiscing elit.`
+`Lorem ipsum dolor sit amet <span class='icon icon-arrow-down-2 inline-icon' aria-hidden='true'></span> consectetur adipiscing elit.`
 
 Each of the classes have a specific function and are required alongside the attribute.
 
-`icon` = the global icon class responsible for setting the required styles for icons<br>
-`icon-controls-right` = the icon class that you wish to use. See the icon breakdown tables below to find a list of available icons<br>
-`inline-icon` = the custom class required to align the icons correctly within the text area<br>
+`icon` = the global icon class responsible for setting the required styles for icons <br>
+`icon-arrow-down-2` = the icon class that you wish to use. See the icon breakdown tables below to find a list of available icons <br>
+`inline-icon` = the custom class required to align the icons correctly within the text area <br>
 
 The `aria-hidden` attribute is required to remove the icon from the screen reader read order. 
+
+<img width="898" alt="Screenshot 2022-11-22 at 11 23 13" src="https://user-images.githubusercontent.com/11569678/203342266-1652b48e-40bd-473e-84fc-d3c6c6a63a41.png">
 
 ## Customising icons
 
