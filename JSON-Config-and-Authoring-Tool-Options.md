@@ -4,7 +4,17 @@ Alongside [Custom Classes](https://github.com/adaptlearning/adapt-contrib-vanill
 
 ## Explanation
 
-`_vanilla` (object): The following attributes configure the defaults for Vanilla. These include `_backgroundImage`, `_backgroundStyles`, and `_minimumHeights`. Global attributes are available at contentObject, article, and block level.
+`_vanilla` (object): The following attributes configure the defaults for Vanilla. These include `_textAlignment`, `_backgroundImage`, `_backgroundStyles`, and `_minimumHeights`. Global attributes are available at contentObject, article, and block level.
+
+### Global text alignment
+
+`_textAlignment` (object): The text alignment object that contains values for `_title`, `_body`, and `_instruction`.
+
+Name | Value
+--- | ---
+`_title` (string) | This attribute defines the alignment of the title element. Properties include `left`, `center`, and `right`. `left`: Aligns the title to the left of the container. `center`: Aligns the title to the center of the container. `right`: Aligns the title to the right of the container. The alignment automatically inverses for right-to-left languages. The default is `` which inherits the natural page direction.
+`_body` (string) | This attribute defines the alignment of the body element. Properties include `left`, `center`, and `right`. `left`: Aligns the body to the left of the container. `center`: Aligns the body to the center of the container. `right`: Aligns the body to the right of the container. The alignment automatically inverses for right-to-left languages. The default is `` which inherits the natural page direction.
+`_instruction` (string) | This attribute defines the alignment of the instruction element. Properties include `left`, `center`, and `right`. `left`: Aligns the instruction to the left of the container. `center`: Aligns the instruction to the center of the container. `right`: Aligns the instruction to the right of the container. The alignment automatically inverses for right-to-left languages. The default is `` which inherits the natural page direction.
 
 ### Global background image
 
@@ -48,21 +58,22 @@ Name | Value
 
 ### contentObjects specific 
 
-`_pageHeader` (object): The backgroundImage object that contains values for `_large`, `_medium` and `_small`.
+`_pageHeader` (object): The page header object that contains objects for `_textAlignment`, `_backgroundImage`, `_backgroundStyles`, and `_minimumHeights`.
 
 Name | Value
 --- | ---
-`_large` (string) | File name (including path) of the image used with large device width. Path should be relative to the *src* folder (e.g., *course/en/images/origami-menu-one.jpg*).
-`_medium` (string) | File name (including path) of the image used with medium device width. Path should be relative to the *src* folder (e.g., *course/en/images/origami-menu-one.jpg*).
-`_small` (string) | File name (including path) of the image used with small device width. Path should be relative to the *src* folder (e.g., *course/en/images/origami-menu-one.jpg*).
+`_textAlignment` (object) | See global text alignment for more details.
+`_backgroundImage` (object) | See global background image for more details.
+`_backgroundStyles` (object) | See global background image styles for more details.
+`_minimumHeights` (object) | See global minimum heights for more details.
 
 ### blocks specific 
 
 `_isDividerBlock` (boolean): Determines whether the CSS class `is-divider-block` will be applied. Acceptable values are `true` and `false`.
 
-`_paddingTop` (string): Changes the value of the blocks top spacing. Double: Doubles the blocks top spacing. Standard: Retains the standard blocks top spacing. Half: Halves the blocks top spacing. Remove: Removes the blocks top spacing. The default value is `standard`.
+`_paddingTop` (string): Changes the value of the blocks top spacing. `double`: Doubles the blocks top spacing. `standard`: Retains the standard blocks top spacing. `half`: Halves the blocks top spacing. `remove`: Removes the blocks top spacing. The default value is `standard`.
 
-`_paddingBottom` (string): Changes the value of the blocks bottom spacing. Double: Doubles the blocks bottom spacing. Standard: Retains the standard blocks bottom spacing. Half: Halves the blocks bottom spacing. Remove: Removes the blocks bottom spacing. The default value is `standard`.
+`_paddingBottom` (string): Changes the value of the blocks bottom spacing. `double`: Doubles the blocks bottom spacing. `standard`: Retains the standard blocks bottom spacing. `half`: Halves the blocks bottom spacing. `remove`: Removes the blocks bottom spacing. The default value is `standard`.
 
 `_componentVerticalAlignment` (string): Defines the vertical alignment of the child component(s) in relation to the block. `top`: Aligns descendents to the top of the block. `center`: Aligns descendents to the center of the block. `bottom`: Aligns descendents to the bottom of the block. The default alignment is `top`.
 
