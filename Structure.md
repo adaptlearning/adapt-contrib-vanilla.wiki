@@ -35,11 +35,11 @@ Folder | Description
 
 ### _defaults 
 
-The defaults folder holds the top level configuration files for the Vanilla theme. The theme's colours, font styles, container and item spacing, and prebuilt animation are defined here. 
+The defaults folder holds the top level configuration files for the Vanilla theme. The theme's colors, font styles, container and item spacing, and prebuilt animation are defined here. 
 
 File | Description 
 --- | --- 
-📄 less/_defaults/_colors.less              | Location of global colour variables 
+📄 less/_defaults/_colors.less              | Location of global color variables 
 📄 less/_defaults/_font-config.less         | Location of global font variables 
 📄 less/_defaults/_font-mixins.less         | The application of the font variables to Adapt's elements 
 📄 less/_defaults/_spacing-config.less      | Location of global element spacing 
@@ -56,7 +56,7 @@ Contains the Vanilla styling for the core Adapt plugins such as **Accordion**, *
 
 ### project 
 
-Houses additional Less that does not fit within the other folders. This can include, but not limited to, classes that affect the visual appearance of one or more plugins or elements such as adding background colour to a block or hiding the back button in the nav bar on a page. 
+Houses additional Less that does not fit within the other folders. This can include, but not limited to, classes that affect the visual appearance of one or more plugins or elements such as adding background color to a block or hiding the back button in the nav bar on a page. 
 
 File | Description 
 --- | --- 
