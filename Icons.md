@@ -6,6 +6,24 @@ An overview of all available icons can be found below:
 
 ![icons-total](https://user-images.githubusercontent.com/11569678/95186603-11495300-07c2-11eb-8b37-c4ff8e0ac816.png)
 
+## Adding icons inline
+
+The Vanilla theme supports the addition of an inline icon within the text content. This can be achieved by adding the following:
+
+`<span class='icon icon-controls-right inline-icon' aria-hidden='true'></span>` 
+
+e.g.
+
+`Lorem ipsum dolor sit amet <span class='icon icon-controls-right inline-icon' aria-hidden='true'></span> consectetur adipiscing elit.`
+
+Each of the classes have a specific function and are required alongside the attribute.
+
+`icon` = the global icon class responsible for setting the required styles for icons<br>
+`icon-controls-right` = the icon class that you wish to use. See the icon breakdown tables below to find a list of available icons<br>
+`inline-icon` = the custom class required to align the icons correctly within the text area<br>
+
+The `aria-hidden` attribute is required to remove the icon from the screen reader read order. 
+
 ## Customising icons
 
 It is possible to expand upon the standard icon set by either editing existing or adding new icons. 
@@ -28,7 +46,7 @@ It is highly recommended that any customisations done to the standard icon set b
 
 ## Adding a new icon font set to Adapt
 
-Coming soon. 
+_Coming soon._ 
 
 ## Icon breakdown
 
