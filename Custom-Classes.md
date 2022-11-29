@@ -122,6 +122,8 @@ Class | Description | Released
 --- | --- | --- 
 `hide-on-desktop` | Wrap content with this custom class to hide content above the medium breakpoint. | v6.1.0 
 `hide-on-mobile` | Wrap content with this custom class to hide content below the medium breakpoint. | v6.1.0 
+`figure-quote` | Add to a `<figure>` element to apply the Vanilla quote styling - see the [semantic HTML](https://github.com/adaptlearning/adapt-contrib-vanilla/wiki/Semantic-HTML#figure-and-figcaption) wiki page for more information. | Unreleased
+`aside-pull-quote` | Add to an `<aside>` element to apply the Vanilla pull quote styling. | Unreleased
 `is-bold` | Applies a bold visual style to the wrapped text content. It is recommend to only apply this class to `<span>` elements | Unreleased
 `is-italic` | Applies an italic visual style to the wrapped text content. It is recommend to only apply this class to `<span>` elements | Unreleased
 
