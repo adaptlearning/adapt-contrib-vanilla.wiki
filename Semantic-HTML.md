@@ -39,6 +39,8 @@ The `<blockquote>` is likely to be one of the most common HTML quote elements to
 </blockquote>
 ```
 
+<img width="909" alt="Screenshot 2022-11-29 at 17 23 22" src="https://user-images.githubusercontent.com/11569678/204599431-620ad966-f011-44aa-98f1-96ddee9f3e3d.png">
+
 ### [q](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/q)
 
 The `<q>` element provides wrapping quote marks to the text within and is "...intended for short [inline] quotations that don't require paragraph breaks...". 
@@ -46,6 +48,8 @@ The `<q>` element provides wrapping quote marks to the text within and is "...in
 ```
 <p>Nulla in vulputate sapien. Mauris lobortis <q>malesuada neque ac</q> gravida. Mauris vitae tempor eros, id bibendum mauris.</p>
 ```
+
+<img width="913" alt="Screenshot 2022-11-29 at 17 23 41" src="https://user-images.githubusercontent.com/11569678/204599698-4e3fe0f5-8955-4151-bd11-9d994a62ed32.png">
 
 ### [cite](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/cite)
 
