@@ -122,8 +122,10 @@ Class | Description | Released
 --- | --- | --- 
 `hide-on-desktop` | Wrap content with this custom class to hide content above the medium breakpoint. | v6.1.0 
 `hide-on-mobile` | Wrap content with this custom class to hide content below the medium breakpoint. | v6.1.0 
+`is-bold` | Applies a bold visual style to the wrapped text content. It is recommend to only apply this class to `<span>` elements | Unreleased
+`is-italic` | Applies an italic visual style to the wrapped text content. It is recommend to only apply this class to `<span>` elements | Unreleased
 
-e.g. 
+### Hide examples
 
 Hide text content below the medium breakpoint
 
@@ -132,3 +134,13 @@ Hide text content below the medium breakpoint
 Hide text content above the medium breakpoint
 
 `Lorem ipsum dolor sit amet, consectetur adipiscing elit.<span class='hide-on-desktop'>Sed magna nibh, blandit id nibh eu, laoreet consequat nunc.</span>`
+
+### Visual style examples
+
+Alter text to be visually bold
+
+`<span class='is-bold'>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</span>`
+
+Alter text to be visually italicised
+
+`<span class='is-italic'>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</span>`
