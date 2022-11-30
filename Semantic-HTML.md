@@ -34,22 +34,22 @@ The `<blockquote>` is likely to be one of the most common HTML quote elements to
 
 ```
 <blockquote>
-  <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam viverra ipsum in ex cursus consectetur nec vitae sapien. </p>
-  <p>Nam congue, nisi quis interdum laoreet, tortor lacus tincidunt purus, ac commodo dolor felis hendrerit lectus.</p>
+  <p>Pellentesque vehicula odio sed aliquam porta. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas.</p>
+  <p>Morbi bibendum metus sit amet diam feugiat, vel sollicitudi est rhoncus. In ultricies turpis at lacus fermentum aliquet. In hac habitasse platea dictumst.</p>
 </blockquote>
 ```
 
-<img width="909" alt="Screenshot 2022-11-29 at 17 23 22" src="https://user-images.githubusercontent.com/11569678/204599431-620ad966-f011-44aa-98f1-96ddee9f3e3d.png">
+<img width="907" alt="Screenshot 2022-11-30 at 12 28 16" src="https://user-images.githubusercontent.com/11569678/204796467-458e18fb-7c8e-496c-aef7-38861c4db450.png">
 
 ### [q](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/q)
 
 The `<q>` element provides wrapping quote marks to the text within and is "...intended for short [inline] quotations that don't require paragraph breaks...". 
 
 ```
-<p>Nulla in vulputate sapien. Mauris lobortis <q>malesuada neque ac</q> gravida. Mauris vitae tempor eros, id bibendum mauris.</p>
+<p>In aliquam <q>vehicula mauris et hendrerit, nulla sed <q>dui dictum</q>, faucibus ipsum sed</q>, dictum diam.</p>
 ```
 
-<img width="913" alt="Screenshot 2022-11-29 at 17 23 41" src="https://user-images.githubusercontent.com/11569678/204599698-4e3fe0f5-8955-4151-bd11-9d994a62ed32.png">
+<img width="913" alt="Screenshot 2022-11-30 at 12 28 39" src="https://user-images.githubusercontent.com/11569678/204796540-7c5f275e-5036-4f07-98ee-f5cb3ee7a629.png">
 
 ### [cite](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/cite)
 
@@ -58,8 +58,10 @@ The `<cite>` element is used in conjunction with the `<blockquote>` and `<q>` to
 It should be noted that there is disagreement between W3 and WHATWG as to whether the `<cite>` element may include the authors name. For avoidance of doubt, the Vanilla theme is set up to support quotation using the `<figure>` element and `<figcaption>` for attribution.
 
 ```
-<p>Donec vestibulum, mauris blandit molestie ullamcorper, tortor turpis suscipit sem, euismod rhoncus <cite>lorem ipsum</cite>.</p>
+<p>Donec viverra vehicula luctus. <cite>Mauris eu</cite> convallis ligula. Sed tempor feugiat ipsum id maximus.</p>
 ```
+
+<img width="900" alt="Screenshot 2022-11-30 at 12 35 34" src="https://user-images.githubusercontent.com/11569678/204797935-8f542e9b-6c1a-4165-bd23-3823afc237db.png">
 
 ### [figure](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/figure) and [figcaption](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/figcaption)
 
@@ -72,12 +74,13 @@ These two elements can be combined to create a semantically correct, browser sty
 ```
 <figure>
   <blockquote>
-    <p>Donec vel justo finibus, dignissim lorem a, rhoncus metus. Suspendisse vel metus aliquet, pellentesque erat in.</p>
-    <p>Suspendisse sagittis, ligula eu consequat condimentum, nulla risus convallis felis, et lobortis orci lorem eu nunc.</p>
+    <p>Nam quis eros pretium, commodo quam vel, posuere velit. Cras consectetur pellentesque lacus. In arcu nibh, volutpat eget lacus ut, ultricies dapibus arcu. Nulla ut ante ut mauris lobortis volutpat vitae vitae erat. Curabitur egestas viverra lorem id molestie. Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus.</p>
   </blockquote>
-  <figcaption><cite>Lorem ipsum</cite> by dolor sit amet</figcaption>
+  <figcaption><cite>Lorem Ipsum</cite> by Joe Bloggs</figcaption>
 </figure>
 ```
+
+<img width="900" alt="Screenshot 2022-11-30 at 12 38 29" src="https://user-images.githubusercontent.com/11569678/204799262-4520982c-33b1-4910-a9fa-50c3fbde9d79.png">
 
 #### figure custom class
 
@@ -88,3 +91,5 @@ To apply the pre-built Vanilla quote styling, add the custom class `figure-quote
   ...
 </figure>
 ```
+
+<img width="900" alt="Screenshot 2022-11-30 at 12 43 36" src="https://user-images.githubusercontent.com/11569678/204799484-bdf2dc39-5ad3-4900-9240-601ad834f2f1.png">
