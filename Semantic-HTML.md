@@ -67,7 +67,7 @@ It should be noted that there is disagreement between W3 and WHATWG as to whethe
 
 The `<figure>` element is not exclusively used for quotes, instead it "...represents self-contained content...". This is to say that everything within should be considered a singular piece of content. 
 
-The `<figcaption>` element provides "A caption [that] can be associated with the `<figure>` element..." . It is for use exclusively within the `<figure>` element and must be either the first or last element within its parent. 
+The `<figcaption>` element provides "A caption [that] can be associated with the `<figure>` element...". It is for use exclusively within the `<figure>` element and must be either the first or last element within its parent. 
 
 These two elements can be combined to create a semantically correct, browser styled, self-contained quote with either an author and / or a creative work attribution. 
 
@@ -93,3 +93,25 @@ To apply the pre-built Vanilla quote styling, add the custom class `figure-quote
 ```
 
 <img width="900" alt="Screenshot 2022-11-30 at 12 43 36" src="https://user-images.githubusercontent.com/11569678/204799484-bdf2dc39-5ad3-4900-9240-601ad834f2f1.png">
+
+### [aside](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/aside)
+
+Similarly to `<figure>`, the `<aside>` element isn't strictly used for quotes but instead it "...represents a portion of a document whose content is only indirectly related to the document's main content". As such, the element provides an ideal base from which to build a semantically correct pull quote. 
+
+```
+<aside class="aside-pull-quote" role="doc-pullquote presentation" aria-hidden="true">
+  Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam feugiat faucibus eros, sed porttitor velit sollicitudin id.
+</aside>
+```
+
+#### aside custom class
+
+To apply the pre-defined Vanilla pull quote styling, add the custom class `aside-pull-quote` to the `<aside>` element. See the screenshot below for the standard visual display. 
+
+#### aside role and aria attribute
+
+The `doc-pullquote` aria role "is typically used on blockquote, aside and div elements when the quote is duplicated in a separate element. The addition of an aria-hidden attribute in these cases prevents the content from being read again to users of assistive technologies.
+
+Note: the ARIA 1.1 specification currently advises adding the backup role of presentation until support for none becomes more prevalent. As doc-pullquote inherits from none, the same advice applies for this role." [reference](http://kb.daisy.org/publishing/docs/html/dpub-aria/doc-pullquote.html)
+
+<img width="920" alt="Screenshot 2022-11-30 at 14 25 10" src="https://user-images.githubusercontent.com/11569678/204821231-fbae796a-7a8d-490f-9f47-9cc23950dc49.png">
