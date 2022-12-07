@@ -10,7 +10,7 @@ An overview of all available icons can be found below:
 
 The Vanilla theme supports the addition of an inline icon within the text content. This can be achieved by adding the following:
 
-`<span class='icon icon-controls-right inline-icon' aria-hidden='true'></span>` 
+`<span class='icon icon-arrow-down-2 inline-icon' aria-hidden='true'></span>` 
 
 e.g.
 
@@ -18,9 +18,11 @@ e.g.
 
 Each of the classes have a specific function and are required alongside the attribute.
 
-`icon` = the global icon class responsible for setting the required styles for icons <br>
-`icon-arrow-down-2` = the icon class that you wish to use. See the icon breakdown tables below to find a list of available icons <br>
-`inline-icon` = the custom class required to align the icons correctly within the text area <br>
+Class | Description
+--- | ---
+`icon` | The global icon class responsible for setting the required styles for icons. 
+`icon-arrow-down-2` | The icon class that you wish to use. See the <a href="#icon-breakdown">icon breakdown</a> tables below to find a list of available icons. 
+`inline-icon` | The custom class required to align the icons correctly with the text. 
 
 The `aria-hidden` attribute is required to remove the icon from the screen reader read order. 
 
@@ -49,6 +51,8 @@ It is highly recommended that any customisations done to the standard icon set b
 ## Adding a new icon font set to Adapt
 
 _Coming soon._ 
+
+<a name="icon-breakdown"></a>
 
 ## Icon breakdown
 
