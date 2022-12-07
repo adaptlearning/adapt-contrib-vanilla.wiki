@@ -16,13 +16,13 @@ Whilst not strictly part of the Vanilla theme, there is functionality available 
 
 There are a number of pre-defined classes that can be used to animate elements within Adapt. They are;
 
-Class | Definition
---- | --- 
-`fade-in` | Fades the targeted element in from 0 opacity to 1
-`fade-in-left` | Fades and slides the targeted element in from the left side
-`fade-in-right` | Fades and slides the targeted element in from the right side
-`fade-in-top` | Fades and slides the targeted element in from the top
-`fade-in-bottom` | Fades and slides the targeted element in from the bottom
+Class | Definition | Released 
+--- | --- | --- 
+`fade-in` | Fades the targeted element in from 0 opacity to 1 | v5.0.0 
+`fade-in-left` | Fades and slides the targeted element in from the left side | v5.0.0 
+`fade-in-right` | Fades and slides the targeted element in from the right side | v5.0.0 
+`fade-in-top` | Fades and slides the targeted element in from the top | v5.0.0 
+`fade-in-bottom` | Fades and slides the targeted element in from the bottom | v5.0.0 
 
 Additional classes can be used but they must be predefined in one of the Less files
 
