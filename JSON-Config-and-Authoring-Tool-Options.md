@@ -115,6 +115,11 @@ Available options for the page header:
 ```
 "_vanilla": {
   "_pageHeader": {
+    "_textAlignment": {
+      "_title": "",
+      "_body": "",
+      "_instruction": ""
+    },
     "_backgroundImage": {
       "_large": "",
       "_medium": "",
@@ -144,6 +149,11 @@ Available options for the article:
 
 ```
 "_vanilla": {
+  "_textAlignment": {
+    "_title": "",
+    "_body": "",
+    "_instruction": ""
+  },
   "_backgroundImage": {
     "_large": "",
     "_medium": "",
@@ -172,6 +182,11 @@ Available options for the block:
 
 ```
 "_vanilla": {
+  "_textAlignment": {
+    "_title": "",
+    "_body": "",
+    "_instruction": ""
+  },
   "_backgroundImage": {
     "_large": "",
     "_medium": "",
@@ -193,10 +208,27 @@ Available options for the block:
     "_small": ""
   },
   "_isDividerBlock": false,
-  "_componentVerticalAlignment": ""
+  "_paddingTop": "double",
+  "_paddingBottom": "half",
+  "_componentVerticalAlignment": "center"
 }
 ```
 
 Equivalent Authoring Tool view: 
 
 <img width="471" alt="04-block" src="https://user-images.githubusercontent.com/11569678/97897652-b0645a80-1d2e-11eb-8167-397f34238478.png">
+
+### components
+
+Available options for the component:
+
+```
+// components.json
+"_vanilla": {
+  "_textAlignment": {
+    "_title": "",
+    "_body": "",
+    "_instruction": ""
+  }
+}
+```
