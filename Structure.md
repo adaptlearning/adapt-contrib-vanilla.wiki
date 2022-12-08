@@ -16,7 +16,7 @@ The assets folder is the proper location for all media used by the theme. These 
 
 ## Fonts 
 
-The standard font in the Vanilla theme is Open Sans, a Google font, and imported in `_font-config.less`. If an alternative font is required please update the import reference or add the custom font files into this folder and use `@font-face` to refer to these fonts. 
+The standard font in the Vanilla theme is Open Sans, a Google font, which is imported in `_font-config.less` (see file location <a href="#_defaults">here</a>). If an alternative font is required please update the import reference or add the custom font files into this folder and use `@font-face` to refer to these fonts. 
 
 ## JS 
 
