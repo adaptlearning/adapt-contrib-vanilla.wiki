@@ -16,6 +16,8 @@ e.g.
 
 `Lorem ipsum dolor sit amet <span class='icon icon-arrow-down-2 inline-icon' aria-hidden='true'></span> consectetur adipiscing elit.`
 
+<img width="450" alt="Screenshot 2023-01-09 at 16 23 15" src="https://user-images.githubusercontent.com/11569678/211356802-7d8b6b92-fd46-4c01-a4b4-9080a92405c2.png">
+
 Each of the classes have a specific function and are required alongside the attribute.
 
 Class | Description
@@ -24,9 +26,9 @@ Class | Description
 `icon-arrow-down-2` | The icon class that you wish to use. See the <a href="#icon-breakdown">icon breakdown</a> tables below to find a list of available icons. 
 `inline-icon` | The custom class required to align the icons correctly with the text. 
 
-The `aria-hidden` attribute is required to remove the icon from the screen reader read order. 
-
-<img width="898" alt="Screenshot 2022-11-22 at 11 23 13" src="https://user-images.githubusercontent.com/11569678/203342266-1652b48e-40bd-473e-84fc-d3c6c6a63a41.png">
+Attribute | Description
+--- | ---
+`aria-hidden='true'` | This attribute is required to remove the icon from the screen reader read order.
 
 ## Customising icons
 
