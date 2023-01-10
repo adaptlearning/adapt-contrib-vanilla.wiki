@@ -6,6 +6,8 @@ An overview of all available icons can be found below:
 
 ![icons-total](https://user-images.githubusercontent.com/11569678/95186603-11495300-07c2-11eb-8b37-c4ff8e0ac816.png)
 
+<a name="icon-inline"></a>
+
 ## Adding icons inline
 
 The Vanilla theme supports the addition of an inline icon within the text content. This can be achieved by adding the following:
@@ -52,11 +54,19 @@ It is highly recommended that any customisations done to the standard icon set b
 
 ## Adding a new icon font set to Adapt
 
-_Coming soon._ 
+_To be added._ 
 
 <a name="icon-breakdown"></a>
 
 ## Icon breakdown
+
+Below is a list of every icon bundled as part of the Core's [vanilla icon font set](https://github.com/adaptlearning/adapt-contrib-core/tree/master/fonts) and is available in all Adapt projects, Framework and Authoring Tool, as a standard. 
+
+Header | Description
+--- | ---
+Icon name | The name of the source file used to create the icon. For the most part this information can be safely ignored though it is useful when editing icons within IcoMoon.
+CSS class name | The class name required to use <a href="#icon-inline">inline icons</a>. Can also be used within Less for adding an icon to an element.
+Content ID | The id assigned to the icon within the font set. Can be safely ignored unless editing icons within IcoMoon.
 
 ![icons-01](https://user-images.githubusercontent.com/11569678/95186616-15757080-07c2-11eb-98f9-b408231c861e.png)
 
