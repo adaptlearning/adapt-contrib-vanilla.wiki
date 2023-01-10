@@ -60,7 +60,7 @@ _Coming soon._
 
 ![icons-01](https://user-images.githubusercontent.com/11569678/95186616-15757080-07c2-11eb-98f9-b408231c861e.png)
 
-Icon | CSS class name | Content ID |  | Icon | CSS class name | Content ID
+Icon name | CSS class name | Content ID |  | Icon name | CSS class name | Content ID
 -- | -- | -- | -- | -- | -- | --
 arrow-with-circle-down | `.icon-arrow-with-circle-down` | e900 |  | info-with-circle | `.icon-info-with-circle` | e908
 arrow-with-circle-left | `.icon-arrow-with-circle-left` | e901 |  | location | `.icon-location` | e909
@@ -73,7 +73,7 @@ chevron-with-circle-up | `.icon-chevron-with-circle-up` | e907 |  | text-documen
 
 ![icons-02](https://user-images.githubusercontent.com/11569678/95186617-15757080-07c2-11eb-9279-ddfe514dde52.png)
 
-Icon | CSS class name | Content ID |  | Icon | CSS class name | Content ID
+Icon name | CSS class name | Content ID |  | Icon name | CSS class name | Content ID
 -- | -- | -- | -- | -- | -- | --
 trophy | `.icon-trophy` | e910 |  | mobile | `.icon-mobile` | e918
 arrow-down | `.icon-arrow-down` | e911 |  | desktop | `.icon-desktop` | e919
@@ -86,7 +86,7 @@ mouse | `.icon-mouse` | e917 |  | profile | `.icon-profile` | e91f
 
 ![icons-03](https://user-images.githubusercontent.com/11569678/95186619-160e0700-07c2-11eb-9b41-c1971ae02771.png)
 
-Icon | CSS class name | Content ID |  | Icon | CSS class name | Content ID
+Icon name | CSS class name | Content ID |  | Icon name | CSS class name | Content ID
 -- | -- | -- | -- | -- | -- | --
 pin | `.icon-pin` | e920 |  | popup | `.icon-popup` | e928
 map | `.icon-map` | e921 |  | search | `.icon-search` | e929
@@ -99,7 +99,7 @@ home | `.icon-home` | e927 |  | tag | `.icon-tag` | e92f
 
 ![icons-04](https://user-images.githubusercontent.com/11569678/95186620-160e0700-07c2-11eb-8a67-e3ae9d17bb05.png)
 
-Icon | CSS class name | Content ID |  | Icon | CSS class name | Content ID
+Icon name | CSS class name | Content ID |  | Icon name | CSS class name | Content ID
 -- | -- | -- | -- | -- | -- | --
 camera | `.icon-camera` | e930 |  | timer | `.icon-timer` | e938
 feedback | `.icon-feedback` | e931 |  | drag | `.icon-drag` | e939
@@ -112,7 +112,7 @@ calendar | `.icon-calendar` | e937 |  | pie-chart | `.icon-pie-chart` | e93f
 
 ![icons-05](https://user-images.githubusercontent.com/11569678/95186622-160e0700-07c2-11eb-813e-9876a57a631c.png)
 
-Icon | CSS class name | Content ID |  | Icon | CSS class name | Content ID
+Icon name | CSS class name | Content ID |  | Icon name | CSS class name | Content ID
 -- | -- | -- | -- | -- | -- | --
 bar-graph | `.icon-bar-graph` | e940 |  | info | `.icon-info` | e948
 scatter-graph | `.icon-scatter-graph` | e941 |  | question | `.icon-question` | e949
@@ -125,7 +125,7 @@ plus | `.icon-plus` | e947 |  | portrait | `.icon-portrait` | e94f
 
 ![icons-06](https://user-images.githubusercontent.com/11569678/95186625-16a69d80-07c2-11eb-8302-04cc74a7c1d3.png)
 
-Icon | CSS class name | Content ID |  | Icon | CSS class name | Content ID
+Icon name | CSS class name | Content ID |  | Icon name | CSS class name | Content ID
 -- | -- | -- | -- | -- | -- | --
 screens | `.icon-screens` | e950 |  | download | `.icon-download` | e958
 landscape | `.icon-landscape` | e951 |  | upload | `.icon-upload` | e959
@@ -138,7 +138,7 @@ save | `.icon-save` | e957 |  | controls-down | `.icon-controls-down` | e95f
 
 ![icons-07](https://user-images.githubusercontent.com/11569678/95186627-16a69d80-07c2-11eb-94f2-74c253f753ad.png)
 
-Icon | CSS class name | Content ID |  | Icon | CSS class name | Content ID
+Icon name | CSS class name | Content ID |  | Icon name | CSS class name | Content ID
 -- | -- | -- | -- | -- | -- | --
 controls-left | `.icon-controls-left` | e960 |  | ellipsis | `.icon-ellipsis` | e968
 controls-right | `.icon-controls-right` | e961 |  | up-down | `.icon-up-down` | e969
@@ -151,7 +151,7 @@ dot | `.icon-dot` | e967 |  | radio-unchecked | `.icon-radio-unchecked` | e96f
 
 ![icons-08](https://user-images.githubusercontent.com/11569678/95186628-16a69d80-07c2-11eb-83af-56b4c2673075.png)
 
-Icon | CSS class name | Content ID |  | Icon | CSS class name | Content ID
+Icon name | CSS class name | Content ID |  | Icon name | CSS class name | Content ID
 -- | -- | -- | -- | -- | -- | --
 language-1 | `.icon-language-1` | e970 |  | arrow-down-2 | `.icon-arrow-down-2` | e978
 accessibility | `.icon-accessibility` | e971 |  | arrow-left-2 | `.icon-arrow-left-2` | e979
@@ -164,7 +164,7 @@ alert | `.icon-alert` | e977 |  | arrow-up-3 | `.icon-arrow-up-3` | e97f
 
 ![icons-09](https://user-images.githubusercontent.com/11569678/95186629-173f3400-07c2-11eb-90f3-1e2513291f0b.png)
 
-Icon | CSS class name | Content ID |  | Icon | CSS class name | Content ID
+Icon name | CSS class name | Content ID |  | Icon name | CSS class name | Content ID
 -- | -- | -- | -- | -- | -- | --
 attachment | `.icon-attachment` | e980 |  | crop | `.icon-crop` | e988
 block | `.icon-block` | e981 |  | devices | `.icon-devices` | e989
@@ -177,7 +177,7 @@ copyright | `.icon-copyright` | e987  |  | favourite | `.icon-favourite` | e98f
 
 ![icons-10](https://user-images.githubusercontent.com/11569678/95186632-173f3400-07c2-11eb-8fd2-279c364d66e0.png)
 
-Icon | CSS class name | Content ID |  | Icon | CSS class name | Content ID
+Icon name | CSS class name | Content ID |  | Icon name | CSS class name | Content ID
 -- | -- | -- | -- | -- | -- | --
 google-translate | `.icon-google-translate` | e990 |  | question-circle | `.icon-question-circle` | e998
 hand | `.icon-hand` | e991 |  | quote-close | `.icon-quote-close` | e999
@@ -190,7 +190,7 @@ ordered-list | `.icon-ordered-list` | e997 |  | tablet | `.icon-tablet` | e99f
 
 ![icons-11](https://user-images.githubusercontent.com/11569678/95186634-173f3400-07c2-11eb-870a-54f820b4727c.png)
 
-Icon | CSS class name | Content ID |  | Icon | CSS class name | Content ID
+Icon name | CSS class name | Content ID |  | Icon name | CSS class name | Content ID
 -- | -- | -- | -- | -- | -- | --
 thumb-down | `.icon-thumb-down` | e9a0 |  | video-fast-forward | `.icon-video-fast-forward` | e9a8
 thumb-up | `.icon-thumb-up` | e9a1 |  | video-fullscreen | `.icon-video-fullscreen` | e9a9
@@ -203,7 +203,7 @@ video-exit-fullscreen | `.icon-video-exit-fullscreen` | e9a7 |   | video-replay 
 
 ![icons-12](https://user-images.githubusercontent.com/11569678/95186635-17d7ca80-07c2-11eb-9858-c8bf22c20bf7.png)
 
-Icon | CSS class name | Content ID |  | Icon | CSS class name | Content ID
+Icon name | CSS class name | Content ID |  | Icon name | CSS class name | Content ID
 -- | -- | -- | -- | -- | -- | --
 video-rewind | `.icon-video-rewind` | e9b0 |  | emotion-ok | `.icon-emotion-ok` | e9b8
 video-skip-back | `.icon-video-skip-back` | e9b1 |  | emotion-sad | `.icon-emotion-sad` | e9b9
@@ -216,7 +216,7 @@ emotion-not-ok | `.icon-emotion-not-ok` | e9b7 |  | deviantart | `.icon-devianta
 
 ![icons-13](https://user-images.githubusercontent.com/11569678/95186636-17d7ca80-07c2-11eb-9403-e2298fef0434.png)
 
-Icon | CSS class name | Content ID |  | Icon | CSS class name | Content ID
+Icon name | CSS class name | Content ID |  | Icon name | CSS class name | Content ID
 -- | -- | -- | -- | -- | -- | --
 doc-excel | `.icon-doc-excel` | e9c0 |  | instagram-2 | `.icon-instagram-2` | e9c8
 doc-pdf | `.icon-doc-pdf` | e9c1 |  | instagram | `.icon-instagram` | e9c9
@@ -229,7 +229,7 @@ github | `.icon-github` | e9c7 |  | qq-2 | `.icon-qq-2` | e9cf
 
 ![icons-14](https://user-images.githubusercontent.com/11569678/95186637-17d7ca80-07c2-11eb-9c68-af0a093b8a26.png)
 
-Icon | CSS class name | Content ID |  | Icon | CSS class name | Content ID
+Icon name | CSS class name | Content ID |  | Icon name | CSS class name | Content ID
 -- | -- | -- | -- | -- | -- | --
 qq | `.icon-qq` | e9d0 |  | soundcloud | `.icon-soundcloud` | e9d8
 reddit-2 | `.icon-reddit-2` | e9d1 |  | steam-2 | `.icon-steam-2` | e9d9
@@ -242,7 +242,7 @@ soundcloud-2 | `.icon-soundcloud-2` | e9d7 |  | twitch | `.icon-twitch` | e9df
 
 ![icons-15](https://user-images.githubusercontent.com/11569678/95186638-18706100-07c2-11eb-91a9-98a86d040f30.png)
 
-Icon | CSS class name | Content ID |  | Icon | CSS class name | Content ID
+Icon name | CSS class name | Content ID |  | Icon name | CSS class name | Content ID
 -- | -- | -- | -- | -- | -- | --
 twitter-2 | `.icon-twitter-2` | e9e0 |  | weibo | `.icon-weibo` | e9e7
 twitter | `.icon-twitter` | e9e1 |  | xing-2 | `.icon-xing-2` | e9e8
