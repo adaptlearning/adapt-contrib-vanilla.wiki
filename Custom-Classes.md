@@ -52,22 +52,22 @@ The following classes can be applied to components.
 
 ### Columns
 
-Breakpoints are assigned from the smallest screen resolution to the widest until they reach the max page width value. Multiple column classes with different breakpoint selectors can be defined on a singular component to change the layout responsively. The column number assigned to a component is configurable and can be any number between 1 and 12 with 12 equaling full width. The application of columns overrides the `_layout` (Framework) and left / right / full width (Authoring Tool) configuration. It is advisable for beginners not to exceed a combined total of 12 columns for all components within a block for each breakpoint.
+Breakpoints are assigned from the smallest screen resolution to the widest until they reach the max content width value. Multiple column classes with different breakpoint selectors can be defined on a singular menu item (contentObject) or component to change the layout responsively. The column number assigned to a menu item or component is configurable and can be any number between 1 and 12 with 12 equaling full width. The application of columns overrides the component `_layout` (Framework) and left / right / full width (Authoring Tool) configuration. It is advisable for beginners not to exceed a combined total of 12 columns for all components within a block for each breakpoint.
 
 Class | Description | Released 
 --- | --- | --- 
-`col-xs-8` | On screens ranging from 0px to 520px the component fills 8 out of the 12 columns available. | v6.0.0 
-`col-sm-8` | On screens ranging from 520px and above the component fills 8 out of the 12 columns available. | v6.0.0 
-`col-md-8` | On screens ranging from 760px and above the component fills 8 out of the 12 columns available. | v6.0.0 
-`col-lg-8` | On screens ranging from 900px and above the component fills 8 out of the 12 columns available. | v6.0.0 
-`col-xl-8` | On screens above 1440px the component fills 8 out of the 12 columns available. | v6.0.0 
+`col-xs-8` | On screens ranging from 0px to 520px the menu item/component fills 8 out of the 12 columns available. | v6.0.0 
+`col-sm-8` | On screens ranging from 520px and above the menu item/component fills 8 out of the 12 columns available. | v6.0.0 
+`col-md-8` | On screens ranging from 760px and above the menu item/component fills 8 out of the 12 columns available. | v6.0.0 
+`col-lg-8` | On screens ranging from 900px and above the menu item/component fills 8 out of the 12 columns available. | v6.0.0 
+`col-xl-8` | On screens above 1440px the menu item/component fills 8 out of the 12 columns available. | v6.0.0 
 
 `col-[size]-[n]`
 
 Selector | Description
 --- | ---
 [size] | Defines the screen size that the number of columns apply to
-[n] | Defines the number of columns the component will occupy
+[n] | Defines the number of columns the menu item/component will occupy
 
 e.g.
 
