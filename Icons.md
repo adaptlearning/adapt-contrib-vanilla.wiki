@@ -180,7 +180,7 @@ attachment | `.icon-attachment` | e980 |  | crop | `.icon-crop` | e988
 block | `.icon-block` | e981 |  | devices | `.icon-devices` | e989
 camera-off | `.icon-camera-off` | e982 |  | down-up | `.icon-down-up` | e98a
 camera-on | `.icon-camera-on` | e983 |  | ellipsis-vertical | `.icon-ellipsis-vertical` | e98b
-cloud | `.icon-cloud` | e984 |  | exlcamation | `.icon-exlcamation` | e98c
+cloud | `.icon-cloud` | e984 |  | exclamation | `.icon-exclamation` | e98c
 compass | `.icon-compass` | e985 |  | expand_1 | `.icon-expand_1` | e98d
 copy-file | `.icon-copy-file` | e986 |  | extension | `.icon-extension` | e98e
 copyright | `.icon-copyright` | e987  |  | favourite | `.icon-favourite` | e98f
