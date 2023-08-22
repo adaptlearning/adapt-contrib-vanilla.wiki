@@ -13,6 +13,7 @@ Base class | Chain class | Description | Released
 &nbsp; | `transparent-dark` | Sets the background color of the targeted element to transparent and changes the font color to white. Useful for displaying text over a dark background image. | v5.5.0 
 &nbsp; | `black` | Sets the background color of the targeted element to black and changes the font color to white. | v5.5.0
 &nbsp; | `background` | Sets the background color of the targeted element to use the variable `@background` (default is black) and changes the font color to use the variable `@background-inverted` (default is white). These variables can be changed in the `_colors.less` file. | v5.5.0 
+&nbsp; | `white` | Sets the background color of the targeted element to white and changes the font color to black. | v9.8.3 
 
 ## Content Object - contentObjects.json (Framework) / page (Authoring Tool)
 
