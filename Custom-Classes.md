@@ -8,7 +8,7 @@ The following classes can be applied to contentObjects, articles, blocks, and co
 
 Base class | Chain class | Description | Released 
 --- | --- | --- | --- 
-`bg-color` | &nbsp; | The first class of two required to apply a solid background color to the targeted element. Combine with one of the chain classes to apply the respective background color e.g. `bg-color black` or `bg-color background`. Note: the chain class must be a predefined variable.<br><br>The `bg-color` mixin can be extended to include custom colors by adding another entry [here](https://github.com/adaptlearning/adapt-contrib-vanilla/blob/master/less/project/theme-extras.less#L220). | v5.5.0 
+`bg-color` | &nbsp; | The first class of two required to apply a solid background color to the targeted element. Combine with one of the chain classes to apply the respective background color e.g. `bg-color black` or `bg-color background`. Note: the chain class must be a predefined variable.<br><br>The `bg-color` mixin can be extended to include custom colors by adding another entry [here](https://github.com/adaptlearning/adapt-contrib-vanilla/blob/cb5fc98607b042487566bab99daf4c784f5f2afd/less/project/theme-common.less#L10). | v5.5.0 
 &nbsp; | `transparent-light` | Sets the background color of the targeted element to transparent and changes the font color to black. Useful for displaying text over a light background image. | v5.5.0 
 &nbsp; | `transparent-dark` | Sets the background color of the targeted element to transparent and changes the font color to white. Useful for displaying text over a dark background image. | v5.5.0 
 &nbsp; | `black` | Sets the background color of the targeted element to black and changes the font color to white. | v5.5.0
