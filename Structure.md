@@ -60,7 +60,11 @@ Houses additional Less that does not fit within the other folders. This can incl
 
 File | Description 
 --- | --- 
-📄 less/project/theme-extras.less   | Location of useful, optional, visual classes 
+📄 less/project/columns.less   | File containing  12 column layout base CSS
+📄 less/project/theme-blocks.less   | File containing custom classes that target the block level
+📄 less/project/theme-common.less   | File containing custom classes that can target multiple levels
+📄 less/project/theme-components.less   | File containing custom classes that target the component level
+📄 less/project/theme-contentObjects.less   | File containing custom classes that target the content object level
 
 ## Templates 
 
