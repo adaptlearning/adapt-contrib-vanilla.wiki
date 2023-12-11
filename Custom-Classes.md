@@ -17,7 +17,7 @@ Base class | Chain class | Description | Released
 
 ## Content Object - contentObjects.json (Framework) / page (Authoring Tool)
 
-The following class target the contentObject's `_htmlClasses` property / **HTML Classes** text area.
+The following class target the contentObject's `_htmlClasses` property / **HTML Classes** text area. These classes exclusively target the page and should not affect the menu item.
 
 Class | Description | Released 
 --- | --- | --- 
