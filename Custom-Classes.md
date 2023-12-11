@@ -11,7 +11,7 @@ Base class | Chain class | Description | Released
 `bg-color` | &nbsp; | The first class of two required to apply a solid background color to the targeted element. Combine with one of the chain classes to apply the respective background color e.g. `bg-color black` or `bg-color background`. Note: the chain class must be a predefined variable.<br><br>The `bg-color` mixin can be extended to include custom colors by adding another entry [here](https://github.com/adaptlearning/adapt-contrib-vanilla/blob/cb5fc98607b042487566bab99daf4c784f5f2afd/less/project/theme-common.less#L10). | v5.5.0 
 &nbsp; | `transparent-light` | Sets the background color of the targeted element to transparent and changes the font color to black. Useful for displaying text over a light background image. | v5.5.0 
 &nbsp; | `transparent-dark` | Sets the background color of the targeted element to transparent and changes the font color to white. Useful for displaying text over a dark background image. | v5.5.0 
-&nbsp; | `black` | Sets the background color of the targeted element to black and changes the font color to white. | v5.5.0
+&nbsp; | `black` | Sets the background color of the targeted element to black and changes the font color to white. <br/><br/><img width="320" alt="Screenshot 2023-12-11 at 16 31 46" src="https://github.com/adaptlearning/adapt-contrib-vanilla/assets/11569678/1ae4baf5-903b-4ffe-b63b-8f4dc526338e"> | v5.5.0
 &nbsp; | `background` | Sets the background color of the targeted element to use the variable `@background` (default is black) and changes the font color to use the variable `@background-inverted` (default is white). These variables can be changed in the `_colors.less` file. | v5.5.0 
 &nbsp; | `white` | Sets the background color of the targeted element to white and changes the font color to black. | v9.8.3 
 
@@ -32,7 +32,7 @@ Class | Description | Released
 Base class | Chain classes | Description | Released 
 --- | --- | --- | --- 
 `header-color` | &nbsp; | The first class of two required to apply a solid background color to the page header element. Combine with one of the chain classes to apply the respective background color e.g. `header-color black`. Note: the chain class must be a predefined variable. Can be used for both the menu and / or the page header.<br><br>The `header-color` mixin can be extended to include custom colors by adding another entry [here](https://github.com/adaptlearning/adapt-contrib-vanilla/blob/cb5fc98607b042487566bab99daf4c784f5f2afd/less/project/theme-contentObjects.less#L24). | v5.2.0 
-&nbsp; | `black` | Sets the background color of the page header to black and changes the font color to white. | v8.1.1 
+&nbsp; | `black` | Sets the background color of the page header to black and changes the font color to white. <br/><br/><img width="320" alt="Screenshot 2023-12-11 at 16 33 08" src="https://github.com/adaptlearning/adapt-contrib-vanilla/assets/11569678/7336ff72-a7fc-47e9-81b1-6fc60961408d"> | v8.1.1 
 &nbsp; | `transparent-light` | Sets the background color of the page header to transparent and changes the font color to `@font-color`. Useful for displaying text over a light background image. | v5.2.0 
 &nbsp; | `transparent-dark` | Sets the background color of the page header to transparent and changes the font color to `@font-color-inverted`. Useful for displaying text over a dark background image. | v5.2.0 
 &nbsp; | `background` | Sets the background color of the page header to use the variable `@background` (default is black) and changes the font color to use the variable `@background-inverted` (default is white). These variables can be changed in the `_colors.less` file. | v5.2.0 
@@ -83,7 +83,7 @@ The following classes can be applied to components.
 Base class | Chain classes | Description | Released 
 --- | --- | --- | --- 
 `comp-header-bg-color` | &nbsp; | The first class of two required to apply a solid background color to the component header specifically. Combine with one of the chain classes to apply the respective background color e.g. `comp-header-bg-color black`. Note: the chain class must be a predefined variable.<br><br>The `comp-header-bg-color` mixin can be extended to include custom colors by adding another entry [here](https://github.com/adaptlearning/adapt-contrib-vanilla/blob/cb5fc98607b042487566bab99daf4c784f5f2afd/less/project/theme-components.less#L9) | v6.1.0 
-&nbsp; | `black` | Sets the background color of the component header to black and changes the font color to white. | v6.1.0 
+&nbsp; | `black` | Sets the background color of the component header to black and changes the font color to white. <br/><br /><img width="320" alt="Screenshot 2023-12-11 at 16 26 37" src="https://github.com/adaptlearning/adapt-contrib-vanilla/assets/11569678/59f87efa-f247-4508-bf49-8307031ef94c"> | v6.1.0 
 
 ### Media
 
