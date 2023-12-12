@@ -73,4 +73,15 @@ This folder contains schema.json files that provide the theme related config to 
 
 ## Templates 
 
-Templates stored in the Adapt Framework or associated plugins can be overridden in a theme by creating a new file within the templates folder with the same name and file format as the original. 
+The template files are the bite sized chunks of HTML that make up Adapt. The template files are (`.hbs` or `.jsx`) stored in the Adapt Framework Core or associated plugins. They can be overridden in a theme by creating a new file within the templates folder with the same name and file format as the original. 
+
+### Example
+
+#### Task
+Add a new subtitle section to the block template.
+
+#### Guide
+* Copy the `block.hbs` file from `core/templates/`.
+* Paste the file into your theme templates folder located `theme/[THEME]/templates/`.
+* Edit the newly duplicated file to add the required subtitle section.
+* Save the edited file and recompile the project.
