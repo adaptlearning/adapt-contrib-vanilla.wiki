@@ -8,6 +8,7 @@ Folder | Description
 📁 fonts      | Optional global fonts can be added here 
 📁 js         | JavaScript files on which the theme depends 
 📁 less       | Location of any [LESS](http://lesscss.org/) based CSS files 
+📁 schema     | Folder containing schema.json files for the Authoring Tool
 📁 templates  | Optional global template overrides can be added here 
 
 ## Assets 
@@ -65,6 +66,10 @@ File | Description
 📄 less/project/theme-common.less   | File containing custom classes that can target multiple levels
 📄 less/project/theme-components.less   | File containing custom classes that target the component level
 📄 less/project/theme-contentObjects.less   | File containing custom classes that target the content object level
+
+## Schema
+
+This folder contains schema.json files that provide the theme related config to the user interface of the Authoring Tool. For more information please refer to the [Authoring Tools wiki page](https://github.com/adaptlearning/adapt_authoring/wiki/Properties-Schema).
 
 ## Templates 
 
