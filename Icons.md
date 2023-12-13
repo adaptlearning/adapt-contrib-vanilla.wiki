@@ -32,7 +32,7 @@ Attribute | Description
 --- | ---
 `aria-hidden='true'` | This attribute is required to remove the icon from the screen reader read order.
 
-Note: at present, the color of the icon inherits from the color of the text it sits alongside. If a different color is required for the icon a custom class will be required in the theme.
+Note: the color the icon inherits is the same color as the text that the icon sits alongside. If a different color is required for the icon a custom class will be required in the theme.
 
 ## Customising icons
 
