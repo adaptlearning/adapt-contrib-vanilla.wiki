@@ -68,7 +68,7 @@ Header | Description
 --- | ---
 Icon name | The name of the source file used to create the icon. For the most part this information can be safely ignored though it is useful when editing icons within IcoMoon.
 CSS class name | The class name required to use <a href="#icon-inline">inline icons</a>. Can also be used within Less for adding an icon to an element.
-Content ID | The id assigned to the icon within the font set. Can be safely ignored unless editing icons within IcoMoon.
+Content ID | As icons are bundled together as part of a custom font set they each have a unique content id. For the most part, the content id can be safely ignored for content purposes but it can be useful as a reference when creating custom styles or when adding more icons to the font set. 
 
 ![icons-01](https://user-images.githubusercontent.com/11569678/95186616-15757080-07c2-11eb-98f9-b408231c861e.png)
 
