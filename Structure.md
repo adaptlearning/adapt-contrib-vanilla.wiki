@@ -83,5 +83,5 @@ Add a new subtitle section to the block template.
 #### Guide
 * Copy the `block.hbs` file from `core/templates/`.
 * Paste the file into your theme templates folder located `theme/[THEME]/templates/`.
-* Edit the newly duplicated file to add the required subtitle section.
+* Edit the newly duplicated file to add the required subtitle section. It's good practice to add comments to make it clear where modifications have been made.
 * Save the edited file and recompile the project.
