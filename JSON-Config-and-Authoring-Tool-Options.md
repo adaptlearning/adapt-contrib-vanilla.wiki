@@ -210,7 +210,8 @@ Available options for the block:
   "_isDividerBlock": false,
   "_paddingTop": "double",
   "_paddingBottom": "half",
-  "_componentVerticalAlignment": "center"
+  "_componentVerticalAlignment": "center",
+  "_componentHorizontalAlignment": "right"
 }
 ```
 
