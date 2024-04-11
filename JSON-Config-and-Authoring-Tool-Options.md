@@ -75,6 +75,7 @@ Name | Value | Released
 `_paddingTop` (string) | Changes the value of the blocks top spacing. `double`: Doubles the blocks top spacing. `standard`: Retains the standard blocks top spacing. `half`: Halves the blocks top spacing. `remove`: Removes the blocks top spacing. The default value is `standard`. | v8.0.0 
 `_paddingBottom` (string) | Changes the value of the blocks bottom spacing. `double`: Doubles the blocks bottom spacing. `standard`: Retains the standard blocks bottom spacing. `half`: Halves the blocks bottom spacing. `remove`: Removes the blocks bottom spacing. The default value is `standard`. | v8.0.0 
 `_componentVerticalAlignment` (string) | Defines the vertical alignment of the child component(s) in relation to the block. `top`: Aligns descendents to the top of the block. `center`: Aligns descendents to the center of the block. `bottom`: Aligns descendents to the bottom of the block. The default alignment is `top`. | v7.1.0 
+`_componentHorizontalAlignment` (string) | Defines the horizontal alignment of the child component(s) in relation to the block. `left`: Aligns descendents to the left of the block. `center`: Aligns descendents to the center of the block. `right`: Aligns descendents to the right of the block. The default alignment is `left`. | v9.5.0
 
 ## Examples 
 
