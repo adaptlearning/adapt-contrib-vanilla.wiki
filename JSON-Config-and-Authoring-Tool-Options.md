@@ -22,6 +22,7 @@ Name | Value | Released
 
 Name | Value | Released 
 --- | --- | --- 
+`_xlarge` (string) | File name (including path) of the image used with xlarge device width. Path should be relative to the *src* folder (e.g., *course/en/images/origami-menu-one.jpg*). | v9.6.15 
 `_large` (string) | File name (including path) of the image used with large device width. Path should be relative to the *src* folder (e.g., *course/en/images/origami-menu-one.jpg*). | v5.0.0 
 `_medium` (string) | File name (including path) of the image used with medium device width. Path should be relative to the *src* folder (e.g., *course/en/images/origami-menu-one.jpg*). | v5.0.0 
 `_small` (string) | File name (including path) of the image used with small device width. Path should be relative to the *src* folder (e.g., *course/en/images/origami-menu-one.jpg*). | v5.0.0 
@@ -42,6 +43,7 @@ Name | Value | Released
 
 Name | Value | Released 
 --- | --- | --- 
+`_xlarge` (number) | The minimum height should only be used in instances where the image container height needs to be greater than the content e.g. to prevent a background image being cropped. | v9.6.15
 `_large` (number) | The minimum height should only be used in instances where the image container height needs to be greater than the content e.g. to prevent a background image being cropped. | v5.0.0 
 `_medium` (number) | The minimum height should only be used in instances where the image container height needs to be greater than the content e.g. to prevent a background image being cropped. | v5.0.0 
 `_small` (number) | The minimum height should only be used in instances where the image container height needs to be greater than the content e.g. to prevent a background image being cropped. | v5.0.0 
@@ -52,6 +54,7 @@ Name | Value | Released
 
 Name | Value | Released 
 --- | --- | --- 
+`_xlarge` (string) | Custom CSS class that is applied at the large device width. | v9.6.15 
 `_large` (string) | Custom CSS class that is applied at the large device width. | v5.4.0 
 `_medium` (string) | Custom CSS class that is applied at the medium device width. | v5.4.0 
 `_small` (string) | Custom CSS class that is applied at the small device width. | v5.4.0 
@@ -88,6 +91,7 @@ Available options for the page:
 ```
 "_vanilla": {
   "_backgroundImage": {
+    "_xlarge": "",
     "_large": "",
     "_medium": "",
     "_small": ""
@@ -98,6 +102,7 @@ Available options for the page:
     "_backgroundPosition": ""
   },
   "_responsiveClasses": {
+    "_xlarge": "",
     "_large": "",
     "_medium": "",
     "_small": ""
@@ -122,6 +127,7 @@ Available options for the page header:
       "_instruction": ""
     },
     "_backgroundImage": {
+      "_xlarge": "",
       "_large": "",
       "_medium": "",
       "_small": ""
@@ -132,7 +138,8 @@ Available options for the page header:
       "_backgroundPosition": ""
     },
     "_minimumHeights": {
-      "_large": 600,
+      "_xlarge": "600",
+      "_large": 500,
       "_medium": 400,
       "_small": 200
     }
@@ -156,6 +163,7 @@ Available options for the article:
     "_instruction": ""
   },
   "_backgroundImage": {
+    "_xlarge": "",
     "_large": "",
     "_medium": "",
     "_small": ""
@@ -166,6 +174,7 @@ Available options for the article:
     "_backgroundPosition": ""
   },
   "_responsiveClasses": {
+    "_xlarge": "",
     "_large": "",
     "_medium": "",
     "_small": ""
@@ -189,6 +198,7 @@ Available options for the block:
     "_instruction": ""
   },
   "_backgroundImage": {
+    "_xlarge": "",
     "_large": "",
     "_medium": "",
     "_small": ""
@@ -199,11 +209,13 @@ Available options for the block:
     "_backgroundPosition": ""
   },
   "_minimumHeights": {
-    "_large": 600,
+    "_xlarge": "600",
+    "_large": 500,
     "_medium": 400,
     "_small": 200
   },
   "_responsiveClasses": {
+    "_xlarge": "",
     "_large": "",
     "_medium": "",
     "_small": ""
