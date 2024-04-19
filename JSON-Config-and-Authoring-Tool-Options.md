@@ -18,7 +18,7 @@ Name | Value | Released
 
 ### Global background image
 
-`_backgroundImage` (object): The backgroundImage object that contains values for `_large`, `_medium`, and `_small`.
+`_backgroundImage` (object): The backgroundImage object that contains values for `_xlarge`, `_large`, `_medium`, and `_small`.
 
 Name | Value | Released 
 --- | --- | --- 
@@ -39,7 +39,7 @@ Name | Value | Released
 
 ### Global minimum heights
 
-`_minimumHeights` (object): The minimum heights attribute group specifies the minimum height of the image container at different device widths (`_large`, `_medium`, and `_small`).
+`_minimumHeights` (object): The minimum heights attribute group specifies the minimum height of the image container at different device widths (`_xlarge`, `_large`, `_medium`, and `_small`).
 
 Name | Value | Released 
 --- | --- | --- 
@@ -50,7 +50,7 @@ Name | Value | Released
 
 ### Global responsive classes
 
-`_responsiveClasses` (object): The responsive classes object adds the associated CSS class(es) to the container element at different device widths (`_large`, `_medium`, `_small`). The class(es) are removed between each device width. Useful for applying styles for a particular device width only rather than applying a global `_classes` style. 
+`_responsiveClasses` (object): The responsive classes object adds the associated CSS class(es) to the container element at different device widths (`_xlarge`, `_large`, `_medium`, `_small`). The class(es) are removed between each device width. Useful for applying styles for a particular device width only rather than applying a global `_classes` style. 
 
 Name | Value | Released 
 --- | --- | --- 
@@ -138,7 +138,7 @@ Available options for the page header:
       "_backgroundPosition": ""
     },
     "_minimumHeights": {
-      "_xlarge": "600",
+      "_xlarge": 600,
       "_large": 500,
       "_medium": 400,
       "_small": 200
@@ -209,7 +209,7 @@ Available options for the block:
     "_backgroundPosition": ""
   },
   "_minimumHeights": {
-    "_xlarge": "600",
+    "_xlarge": 600,
     "_large": 500,
     "_medium": 400,
     "_small": 200
