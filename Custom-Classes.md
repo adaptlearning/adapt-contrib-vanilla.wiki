@@ -57,11 +57,11 @@ Breakpoints are assigned from the smallest screen resolution to the widest until
 
 Class | Description | Released 
 --- | --- | --- 
-`col-xs-8` | On screens ranging from 0px to 520px the menu item/component fills 8 out of the 12 columns available. | v6.0.0 
-`col-sm-8` | On screens ranging from 520px and above the menu item/component fills 8 out of the 12 columns available. | v6.0.0 
-`col-md-8` | On screens ranging from 760px and above the menu item/component fills 8 out of the 12 columns available. | v6.0.0 
-`col-lg-8` | On screens ranging from 900px and above the menu item/component fills 8 out of the 12 columns available. | v6.0.0 
-`col-xl-8` | On screens above 1440px the menu item/component fills 8 out of the 12 columns available. | v6.0.0 
+`col-xs-8` | On screens ranging from 0px to 520px, the menu item/component fills 8 out of the 12 columns available. | v6.0.0 
+`col-sm-8` | On screens ranging from 520px and above, the menu item/component fills 8 out of the 12 columns available. | v6.0.0 
+`col-md-8` | On screens ranging from 760px and above, the menu item/component fills 8 out of the 12 columns available. | v6.0.0 
+`col-lg-8` | On screens ranging from 900px and above, the menu item/component fills 8 out of the 12 columns available. | v6.0.0 
+`col-xl-8` | On screens above 1440px, the menu item/component fills 8 out of the 12 columns available. | v6.0.0 
 
 `col-[size]-[n]`
 
@@ -75,6 +75,34 @@ e.g.
 `col-md-8 col-lg-4`
 
 In this example, a component would display at 100% below the medium breakpoint. On a screen size larger than 760px the component display at a width of 8 columns or 66.66% (100% = 12 columns. 100/12 * 8 = 66.66%). On a screen size larger than 900px the larger column class will override the smaller column class and instead display the component with a width of 4 columns or 33.33%.
+
+### Column margins
+
+Similar to column width classes, column margin classes can control how much a component is moved from the left or right.
+
+To move a component a set number of columns from the left (or vice versa for RTL), you can use the `margin-start` classes.
+
+Class | Description | Released 
+--- | --- | --- 
+`margin-start-xs-2` | On screens ranging from 0px to 520px, the component is moved 2 columns from the left | v9.18.0
+`margin-start-sm-2` | On screens ranging from 520px and above, the component is moved 2 columns from the left | v9.18.0
+`margin-start-md-2` | On screens ranging from 760px and above, the component is moved 2 columns from the left | v9.18.0
+`margin-start-lg-2` | On screens ranging from 900px and above, the component is moved 2 columns from the left | v9.18.0
+`margin-start-xl-2` | On screens above 1440px, the component is moved 2 columns from the left | v9.18.0
+
+`margin-start-[size]-[n]`
+
+To move a component a set number of columns from the right (or vice versa for RTL), you can use the `margin-end` classes.
+
+Class | Description | Released 
+--- | --- | --- 
+`margin-end-xs-1` | On screens ranging from 0px to 520px, the component is moved 1 column from the right | v9.18.0
+`margin-end-sm-1` | On screens ranging from 520px and above, the component is moved 1 column from the right | v9.18.0
+`margin-end-md-1` | On screens ranging from 760px and above, the component is moved 1 column from the right | v9.18.0
+`margin-end-lg-1` | On screens ranging from 900px and above, the component is moved 1 column from the right | v9.18.0
+`margin-end-xl-1` | On screens above 1440px, the component is moved 1 column from the right | v9.18.0
+
+`margin-end-[size]-[n]`
 
 ### Common
 
