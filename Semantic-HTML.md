@@ -99,7 +99,7 @@ To apply the pre-built Vanilla quote styling, add the custom class `figure-quote
 Similarly to `<figure>`, the `<aside>` element isn't strictly used for quotes but instead it "...represents a portion of a document whose content is only indirectly related to the document's main content". As such, the element provides an ideal base from which to build a semantically correct pull quote. 
 
 ```
-<aside class="aside-pull-quote" role="doc-pullquote presentation" aria-hidden="true">
+<aside class='aside-pull-quote' role='doc-pullquote presentation' aria-hidden='true'>
   Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam feugiat faucibus eros, sed porttitor velit sollicitudin id.
 </aside>
 ```
