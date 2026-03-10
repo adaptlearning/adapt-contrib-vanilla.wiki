@@ -37,6 +37,14 @@ Base class | Chain classes | Description | Released
 &nbsp; | `transparent-dark` | Sets the background color of the page header to transparent and changes the font color to `@font-color-inverted`. Useful for displaying text over a dark background image. | v5.2.0 
 &nbsp; | `background` | Sets the background color of the page header to use the variable `@background` (default is black) and changes the font color to use the variable `@background-inverted` (default is white). These variables can be changed in the `_colors.less` file. | v5.2.0 
 
+## Article - article.json (Framework) / article (Authoring Tool)
+
+The following classes can be applied to articles.
+
+Class | Description | Released 
+--- | ---  | --- 
+`contain-content-container` | Contain width of child blocks to 70rem (1120px). Optional class to contain content width when using block column layout. | v tbc
+
 ## Block - blocks.json (Framework) / block (Authoring Tool)
 
 The following classes can be applied to blocks.
