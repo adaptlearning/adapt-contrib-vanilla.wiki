@@ -59,9 +59,44 @@ Class | Description | Released
 
 The following classes can be applied to components.
 
-### Columns
+Base class | Chain classes | Description | Released 
+--- | --- | --- | --- 
+`comp-header-bg-color` | &nbsp; | The first class of two required to apply a solid background color to the component header specifically. Combine with one of the chain classes to apply the respective background color e.g. `comp-header-bg-color black`. Note: the chain class must be a predefined variable.<br><br>The `comp-header-bg-color` mixin can be extended to include custom colors by adding another entry [here](https://github.com/adaptlearning/adapt-contrib-vanilla/blob/cb5fc98607b042487566bab99daf4c784f5f2afd/less/project/theme-components.less#L9) | v6.1.0 
+&nbsp; | `black` | Sets the background color of the component header to black and changes the font color to white. <br/><br /><img width="320" alt="Screenshot 2023-12-11 at 16 26 37" src="https://github.com/adaptlearning/adapt-contrib-vanilla/assets/11569678/59f87efa-f247-4508-bf49-8307031ef94c"> | v6.1.0 
 
-Breakpoints are assigned from the smallest screen resolution to the widest until they reach the max content width value. Multiple column classes with different breakpoint selectors can be defined on a singular menu item (contentObject) or component to change the layout responsively. The column number assigned to a menu item or component is configurable and can be any number between 1 and 12 with 12 equaling full width. The application of columns overrides the component `_layout` (Framework) and left / right / full width (Authoring Tool) configuration. It is advisable for beginners not to exceed a combined total of 12 columns for all components within a block for each breakpoint.
+### Media
+
+The following classes can only be applied to the Media component.
+
+Class | Description | Released 
+--- | --- | --- 
+`invert-play-icon` | Inverts the media player play icon from white to black. | v5.2.0 
+`offset-media-controls` | Offset control bar to display underneath the video element instead of overlaid. Useful for videos which contain subtitles or text within the bottom area of the video frame. | v5.6.0 
+
+### Narrative
+
+The following classes can only be applied to the Narrative component.
+
+Class | Description | Released 
+--- | --- | --- 
+`items-are-full-width` | Increases the width of the narrative elements to 100% in desktop view. | Narrative v6.4.0 
+
+## Component Item
+
+The following classes can be applied to component items.
+
+### Hotgraphic item
+
+The following classes can only be applied to the Hotgraphic component item.
+
+Class | Description | Released 
+--- | --- | --- 
+`hide-desktop-image` | Hide the hotgraphic pop up image on desktop. | Hotgraphic v5.0.0 
+`hide-popup-image` | Hide the hotgraphic pop up image for all screen sizes. | Hotgraphic v5.1.1 
+
+## Columns
+
+Breakpoints are assigned from the smallest screen resolution to the widest until they reach the max content width value. Multiple column classes with different breakpoint selectors can be defined on a singular menu item (contentObject), block (tbc) or component to change the layout responsively. The column number assigned to a menu item, block (tbc) or component is configurable and can be any number between 1 and 12 with 12 equaling full width. The application of columns overrides the component `_layout` (Framework) and left / right / full width (Authoring Tool) configuration. It is advisable for beginners not to exceed a combined total of 12 columns for all components within a block for each breakpoint.
 
 Class | Description | Released 
 --- | --- | --- 
@@ -111,45 +146,6 @@ Class | Description | Released
 `margin-end-xl-1` | On screens above 1440px, the component is moved 1 column from the right | v9.18.0
 
 `margin-end-[size]-[n]`
-
-### Common
-
-The following classes can be applied to components.
-
-Base class | Chain classes | Description | Released 
---- | --- | --- | --- 
-`comp-header-bg-color` | &nbsp; | The first class of two required to apply a solid background color to the component header specifically. Combine with one of the chain classes to apply the respective background color e.g. `comp-header-bg-color black`. Note: the chain class must be a predefined variable.<br><br>The `comp-header-bg-color` mixin can be extended to include custom colors by adding another entry [here](https://github.com/adaptlearning/adapt-contrib-vanilla/blob/cb5fc98607b042487566bab99daf4c784f5f2afd/less/project/theme-components.less#L9) | v6.1.0 
-&nbsp; | `black` | Sets the background color of the component header to black and changes the font color to white. <br/><br /><img width="320" alt="Screenshot 2023-12-11 at 16 26 37" src="https://github.com/adaptlearning/adapt-contrib-vanilla/assets/11569678/59f87efa-f247-4508-bf49-8307031ef94c"> | v6.1.0 
-
-### Media
-
-The following classes can only be applied to the Media component.
-
-Class | Description | Released 
---- | --- | --- 
-`invert-play-icon` | Inverts the media player play icon from white to black. | v5.2.0 
-`offset-media-controls` | Offset control bar to display underneath the video element instead of overlaid. Useful for videos which contain subtitles or text within the bottom area of the video frame. | v5.6.0 
-
-### Narrative
-
-The following classes can only be applied to the Narrative component.
-
-Class | Description | Released 
---- | --- | --- 
-`items-are-full-width` | Increases the width of the narrative elements to 100% in desktop view. | Narrative v6.4.0 
-
-## Component Item
-
-The following classes can be applied to component items.
-
-### Hotgraphic item
-
-The following classes can only be applied to the Hotgraphic component item.
-
-Class | Description | Released 
---- | --- | --- 
-`hide-desktop-image` | Hide the hotgraphic pop up image on desktop. | Hotgraphic v5.0.0 
-`hide-popup-image` | Hide the hotgraphic pop up image for all screen sizes. | Hotgraphic v5.1.1 
 
 ## Content
 
