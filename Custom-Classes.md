@@ -37,13 +37,13 @@ Base class | Chain classes | Description | Released
 &nbsp; | `transparent-dark` | Sets the background color of the page header to transparent and changes the font color to `@font-color-inverted`. Useful for displaying text over a dark background image. | v5.2.0 
 &nbsp; | `background` | Sets the background color of the page header to use the variable `@background` (default is black) and changes the font color to use the variable `@background-inverted` (default is white). These variables can be changed in the `_colors.less` file. | v5.2.0 
 
-## Article - article.json (Framework) / article (Authoring Tool)
+## Article - articles.json (Framework) / article (Authoring Tool)
 
 The following classes can be applied to articles.
 
-Class | Description | Released 
---- | ---  | --- 
-`contain-content-container` | Contain width of child blocks to 70rem (1120px). Optional class to contain content width when using block column layout. | v tbc
+| Class | Description | Released |
+| --- | --- | --- |
+| `contain-content-container` | Constrains the width of the block content container within the article to the default content width, preventing it from stretching to the full article width. Intended for use alongside block-level column classes — see [Columns](#columns) for details. | tbc |
 
 ## Block - blocks.json (Framework) / block (Authoring Tool)
 
@@ -96,56 +96,39 @@ Class | Description | Released
 
 ## Columns
 
-Breakpoints are assigned from the smallest screen resolution to the widest until they reach the max content width value. Multiple column classes with different breakpoint selectors can be defined on a singular menu item (contentObject), block (tbc) or component to change the layout responsively. The column number assigned to a menu item, block (tbc) or component is configurable and can be any number between 1 and 12 with 12 equaling full width. The application of columns overrides the component `_layout` (Framework) and left / right / full width (Authoring Tool) configuration. It is advisable for beginners not to exceed a combined total of 12 columns for all components within a block for each breakpoint.
+Column classes can be applied at **menu item**, **block**, or **component** level to control layout width responsively across breakpoints.
 
-Class | Description | Released 
---- | --- | --- 
-`col-xs-8` | On screens ranging from 0px to 520px, the menu item/component fills 8 out of the 12 columns available. | v6.0.0 
-`col-sm-8` | On screens ranging from 520px and above, the menu item/component fills 8 out of the 12 columns available. | v6.0.0 
-`col-md-8` | On screens ranging from 760px and above, the menu item/component fills 8 out of the 12 columns available. | v6.0.0 
-`col-lg-8` | On screens ranging from 900px and above, the menu item/component fills 8 out of the 12 columns available. | v6.0.0 
-`col-xl-8` | On screens above 1440px, the menu item/component fills 8 out of the 12 columns available. | v6.0.0 
+- **Menu item** support added in v9.3.0
+- **Component** support added in v6.0.0
+- **Block** support — tbc (pending [PR #585](https://github.com/adaptlearning/adapt-contrib-vanilla/pull/585))
+
+Breakpoints are assigned from the smallest screen resolution to the widest until they reach the max content width value. Multiple column classes with different breakpoint selectors can be defined on a singular menu item (contentObject), block, or component to change the layout responsively. The column number assigned is configurable and can be any number between 1 and 12, with 12 equalling full width. The application of column classes overrides the component `_layout` (Framework) and left / right / full width (Authoring Tool) configuration. It is advisable for beginners not to exceed a combined total of 12 columns for all components within a block for each breakpoint.
+
+> **Tip for Authoring Tool users:** Column classes can be applied in the AAT, however the AAT enforces a maximum of 2 components per block and the layout system only recognises three positions (`full`, `left`, `right`). This means block-level column layout is not currently supported in the AAT. Column classes are most useful in the AAT at **menu item** and **component** level (max 2 components per block). This is particularly effective for breaking up the default full-width or 50/50 layout — for example, staggering component widths to create more diverse layouts, or increasing text width alongside imagery.
+
+| Class | Description | Released |
+| --- | --- | --- |
+| `col-xs-8` | On screens ranging from 0px to 520px, the menu item/component fills 8 out of the 12 columns available. | Menu item: v9.3.0 / Component: v6.0.0 / Block: tbc |
+| `col-sm-8` | On screens ranging from 520px and above, the menu item/component fills 8 out of the 12 columns available. | Menu item: v9.3.0 / Component: v6.0.0 / Block: tbc |
+| `col-md-8` | On screens ranging from 760px and above, the menu item/component fills 8 out of the 12 columns available. | Menu item: v9.3.0 / Component: v6.0.0 / Block: tbc |
+| `col-lg-8` | On screens ranging from 900px and above, the menu item/component fills 8 out of the 12 columns available. | Menu item: v9.3.0 / Component: v6.0.0 / Block: tbc |
+| `col-xl-8` | On screens above 1440px, the menu item/component fills 8 out of the 12 columns available. | Menu item: v9.3.0 / Component: v6.0.0 / Block: tbc |
 
 `col-[size]-[n]`
 
-Selector | Description
---- | ---
-[size] | Defines the screen size that the number of columns apply to
-[n] | Defines the number of columns the menu item/component will occupy
+| Selector | Description |
+| --- | --- |
+| [size] | Defines the screen size that the number of columns apply to |
+| [n] | Defines the number of columns the menu item/block/component will occupy |
 
 e.g.
 
 `col-md-8 col-lg-4`
 
-In this example, a component would display at 100% below the medium breakpoint. On a screen size larger than 760px the component display at a width of 8 columns or 66.66% (100% = 12 columns. 100/12 * 8 = 66.66%). On a screen size larger than 900px the larger column class will override the smaller column class and instead display the component with a width of 4 columns or 33.33%.
+In this example, a component would display at 100% below the medium breakpoint. On a screen size larger than 760px the component displays at a width of 8 columns or 66.66% (100% = 12 columns. 100/12 * 8 = 66.66%). On a screen size larger than 900px the larger column class will override the smaller column class and instead display the component with a width of 4 columns or 33.33%.
 
-### Column margins
+When applying column classes to a **block**, the optional article class `contain-content-container` can be added to the parent article to constrain the block content container width. See [Article](#article---articlesjson-framework--article-authoring-tool) for details.
 
-Similar to column width classes, column margin classes can control how much a component is moved from the left or right.
-
-To move a component a set number of columns from the left (or vice versa for RTL), you can use the `margin-start` classes.
-
-Class | Description | Released 
---- | --- | --- 
-`margin-start-xs-2` | On screens ranging from 0px to 520px, the component is moved 2 columns from the left | v9.18.0
-`margin-start-sm-2` | On screens ranging from 520px and above, the component is moved 2 columns from the left | v9.18.0
-`margin-start-md-2` | On screens ranging from 760px and above, the component is moved 2 columns from the left | v9.18.0
-`margin-start-lg-2` | On screens ranging from 900px and above, the component is moved 2 columns from the left | v9.18.0
-`margin-start-xl-2` | On screens above 1440px, the component is moved 2 columns from the left | v9.18.0
-
-`margin-start-[size]-[n]`
-
-To move a component a set number of columns from the right (or vice versa for RTL), you can use the `margin-end` classes.
-
-Class | Description | Released 
---- | --- | --- 
-`margin-end-xs-1` | On screens ranging from 0px to 520px, the component is moved 1 column from the right | v9.18.0
-`margin-end-sm-1` | On screens ranging from 520px and above, the component is moved 1 column from the right | v9.18.0
-`margin-end-md-1` | On screens ranging from 760px and above, the component is moved 1 column from the right | v9.18.0
-`margin-end-lg-1` | On screens ranging from 900px and above, the component is moved 1 column from the right | v9.18.0
-`margin-end-xl-1` | On screens above 1440px, the component is moved 1 column from the right | v9.18.0
-
-`margin-end-[size]-[n]`
 
 ## Content
 
