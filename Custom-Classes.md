@@ -43,7 +43,7 @@ The following classes can be applied to articles.
 
 | Class | Description | Released |
 | --- | --- | --- |
-| `contain-content-container` | Constrains the width of the block content container within the article to the default content width, preventing it from stretching to the full article width. Intended for use alongside block-level column classes — see [Columns](#columns) for details. | tbc |
+| `extend-container` | Extend width of child blocks to max page width. Only required when used alongside block-level column classes for greater flexibility with page layout — see [Columns](#columns) for details. | tbc |
 
 ## Block - blocks.json (Framework) / block (Authoring Tool)
 
@@ -127,7 +127,7 @@ e.g.
 
 In this example, a component would display at 100% below the medium breakpoint. On a screen size larger than 760px the component displays at a width of 8 columns or 66.66% (100% = 12 columns. 100/12 * 8 = 66.66%). On a screen size larger than 900px the larger column class will override the smaller column class and instead display the component with a width of 4 columns or 33.33%.
 
-When applying column classes to a **block**, the optional article class `contain-content-container` can be added to the parent article to constrain the block content container width. See [Article](#article---articlesjson-framework--article-authoring-tool) for details.
+When applying column classes to a **block**, the optional article class `extend-container` can be added to the parent article to extend width of child blocks to max page width. See [Article](#article---articlesjson-framework--article-authoring-tool) for details.
 
 
 ## Content
