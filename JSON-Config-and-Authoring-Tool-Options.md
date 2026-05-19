@@ -4,6 +4,14 @@ Alongside [Custom Classes](https://github.com/adaptlearning/adapt-contrib-vanill
 
 `_vanilla` (object): The following attributes configure the defaults for Vanilla. These include `_textAlignment`, `_backgroundImage`, `_backgroundStyles`, and `_minimumHeights`. Global attributes are available at contentObject, article, and block level.
 
+### Favicon
+
+`_favIcon` (object): Configure the favicon displayed in browser tabs and bookmarks.
+
+Name | Value | Released
+--- | --- | ---
+`_src` (string) | Path to favicon image (PNG recommended). Used in browser tabs, bookmarks, and as fallback for Apple touch icon. Use 32 x 32 PNG for browser tabs, or 180 x 180 PNG if also serving as Apple touch icon fallback. Path is relative to *src* folder (e.g., *course/en/images/favicon.png*). | v5.0.0
+
 ### Global text alignment
 
 `_textAlignment` (object): The text alignment object that contains values for `_title`, `_body`, and `_instruction`.
@@ -100,11 +108,21 @@ Name | Value | Released
 
 The [example.json](https://github.com/adaptlearning/adapt-contrib-vanilla/blob/master/example.json) file provides all of the configurable json properties as a blank canvas to build from in the Adapt Framework.
 
+### Course-level configuration
+
+```json
+"_vanilla": {
+  "_favIcon": {
+    "_src": "course/en/images/favicon.png"
+  }
+}
+```
+
 ### contentObjects - page
 
 Available options for the page:
 
-```
+```json
 "_vanilla": {
   "_backgroundImage": {
     "_xlarge": "",
@@ -134,7 +152,7 @@ Equivalent Authoring Tool view:
 
 Available options for the page header:
 
-```
+```json
 "_vanilla": {
   "_pageHeader": {
     "_textAlignment": {
@@ -171,7 +189,7 @@ Equivalent Authoring Tool view:
 
 Available options for the article:
 
-```
+```json
 "_vanilla": {
   "_textAlignment": {
     "_title": "",
@@ -225,7 +243,7 @@ Equivalent Authoring Tool view:
 
 Available options for the block:
 
-```
+```json
 "_vanilla": {
   "_textAlignment": {
     "_title": "",
@@ -290,7 +308,7 @@ Equivalent Authoring Tool view:
 
 Available options for the component:
 
-```
+```json
 // components.json
 "_vanilla": {
   "_textAlignment": {
