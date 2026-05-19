@@ -10,7 +10,7 @@ Alongside [Custom Classes](https://github.com/adaptlearning/adapt-contrib-vanill
 
 Name | Value | Released
 --- | --- | ---
-`_src` (string) | Path to favicon image (PNG recommended). Used in browser tabs, bookmarks, and as fallback for Apple touch icon. Use 32 x 32 PNG for browser tabs, or 180 x 180 PNG if also serving as Apple touch icon fallback. Path is relative to *src* folder (e.g., *course/en/images/favicon.png*). | v5.0.0
+`_src` (string) | Path to favicon image (PNG recommended). Used in browser tabs, bookmarks, and as fallback for Apple touch icon. Use 32 x 32 PNG for browser tabs, or 180 x 180 PNG if also serving as Apple touch icon fallback. Path is relative to *src* folder (e.g., *course/en/images/favicon.png*). | v9.6.0
 
 ### Global text alignment
 
