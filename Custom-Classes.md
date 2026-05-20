@@ -129,6 +129,36 @@ In this example, a component would display at 100% below the medium breakpoint. 
 
 When applying column classes to a **block**, the optional article class `extend-container` can be added to the parent article to extend width of child blocks to max page width. See [Article](#article---articlesjson-framework--article-authoring-tool) for details.
 
+### Column margin classes
+
+Column margin classes can be applied at **menu item**, **block**, or **component** level to offset (indent) an element from the start or end of its container, measured in columns. These are logical properties: `margin-start` indents from the left in LTR languages and from the right in RTL languages; `margin-end` is the inverse.
+
+The column number assigned can be any value between 0 and 12. Combine with column classes to create staggered or offset layouts (e.g. an 8-column component indented 2 columns from the start).
+
+| Class | Description | Released |
+| --- | --- | --- |
+| `margin-start-sm-2` | On screens 520px and above, indents the menu item/block/component 2 columns from the start. | v9.18.0 |
+| `margin-start-md-2` | On screens 760px and above, indents the menu item/block/component 2 columns from the start. | v9.18.0 |
+| `margin-start-lg-2` | On screens 900px and above, indents the menu item/block/component 2 columns from the start. | v9.18.0 |
+| `margin-start-xl-2` | On screens above 1440px, indents the menu item/block/component 2 columns from the start. | v9.18.0 |
+| `margin-end-sm-2` | On screens 520px and above, indents the menu item/block/component 2 columns from the end. | v9.18.0 |
+| `margin-end-md-2` | On screens 760px and above, indents the menu item/block/component 2 columns from the end. | v9.18.0 |
+| `margin-end-lg-2` | On screens 900px and above, indents the menu item/block/component 2 columns from the end. | v9.18.0 |
+| `margin-end-xl-2` | On screens above 1440px, indents the menu item/block/component 2 columns from the end. | v9.18.0 |
+
+`margin-start-[size]-[n]` / `margin-end-[size]-[n]`
+
+| Selector | Description |
+| --- | --- |
+| [size] | Defines the screen size that the margin applies to (`sm`, `md`, `lg`, `xl`) |
+| [n] | Number of columns (0-12) the menu item/block/component is indented from the start or end |
+
+e.g.
+
+`col-md-8 margin-start-md-2`
+
+In this example, a component displays at 100% below the medium breakpoint. On screens 760px and above, the component occupies 8 columns and is indented 2 columns from the start, leaving 2 columns of space on the end.
+
 
 ## Content
 
