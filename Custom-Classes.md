@@ -1,5 +1,3 @@
-# Custom Classes
-
 The Vanilla theme comes with a host of custom classes that can be used to customise and differentiate one theme from another. These custom classes can be added to either the `_classes` property (Framework) or the **Classes** text area (Authoring Tool) unless otherwise stated.
 
 ## Global common classes
@@ -100,7 +98,7 @@ Column classes can be applied at **menu item**, **block**, or **component** leve
 
 - **Menu item** support added in v9.3.0
 - **Component** support added in v6.0.0
-- **Block** support — tbc (pending [PR #585](https://github.com/adaptlearning/adapt-contrib-vanilla/pull/585))
+- **Block** support added in v9.33.0
 
 Breakpoints are assigned from the smallest screen resolution to the widest until they reach the max content width value. Multiple column classes with different breakpoint selectors can be defined on a singular menu item (contentObject), block, or component to change the layout responsively. The column number assigned is configurable and can be any number between 1 and 12, with 12 equalling full width. The application of column classes overrides the component `_layout` (Framework) and left / right / full width (Authoring Tool) configuration. It is advisable for beginners not to exceed a combined total of 12 columns for all components within a block for each breakpoint.
 
