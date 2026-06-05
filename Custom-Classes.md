@@ -4,38 +4,38 @@ The Vanilla theme comes with a host of custom classes that can be used to custom
 
 The following classes can be applied to contentObjects, articles, blocks, and components.
 
-Base class | Chain class | Description | Released 
---- | --- | --- | --- 
-`bg-color` | &nbsp; | The first class of two required to apply a solid background color to the targeted element. Combine with one of the chain classes to apply the respective background color e.g. `bg-color black` or `bg-color background`. Note: the chain class must be a predefined variable.<br><br>From v9.37.0 each chain class also has a prefixed variant e.g. `bg-color bg-black`. The prefixed variant can be safely combined with a `header-color` class on the same article or block without the two conflicting.<br><br>Note: when applied to an article or block, `bg-color` cascades into child blocks and components, recoloring their titles and links to the inverted font color. Apply it to the most specific element you intend to style to avoid unexpected coloring of descendants. (The page header / menu area is unaffected; use `header-color` for that.)<br><br>The `bg-color` mixin can be extended to include custom colors by adding another entry [here](https://github.com/adaptlearning/adapt-contrib-vanilla/blob/0ecf647639b818730b7c6da488dc815bfc6595ab/less/project/theme-common.less#L10). | v5.5.0 
-&nbsp; | `transparent-light` | Sets the background color of the targeted element to transparent and changes the font color to black. Useful for displaying text over a light background image. | v5.5.0 
-&nbsp; | `transparent-dark` | Sets the background color of the targeted element to transparent and changes the font color to white. Useful for displaying text over a dark background image. | v5.5.0 
+Base class | Chain class | Description | Released
+--- | --- | --- | ---
+`bg-color` | &nbsp; | The first class of two required to apply a solid background color to the targeted element. Combine with one of the chain classes to apply the respective background color e.g. `bg-color black` or `bg-color background`. Note: the chain class must be a predefined variable.<br><br>From v9.37.0 each chain class also has a prefixed variant e.g. `bg-color bg-black`. The prefixed variant can be safely combined with a `header-color` class on the same article or block without the two conflicting.<br><br>Note: when applied to an article or block, `bg-color` cascades into child blocks and components, recoloring their titles and links to the inverted font color. Apply it to the most specific element you intend to style to avoid unexpected coloring of descendants. (The page header / menu area is unaffected; use `header-color` for that.)<br><br>The `bg-color` mixin can be extended to include custom colors by adding another entry [here](https://github.com/adaptlearning/adapt-contrib-vanilla/blob/0ecf647639b818730b7c6da488dc815bfc6595ab/less/project/theme-common.less#L10). | v5.5.0
+&nbsp; | `transparent-light` | Sets the background color of the targeted element to transparent and changes the font color to black. Useful for displaying text over a light background image. | v5.5.0
+&nbsp; | `transparent-dark` | Sets the background color of the targeted element to transparent and changes the font color to white. Useful for displaying text over a dark background image. | v5.5.0
 &nbsp; | `black` | Sets the background color of the targeted element to black and changes the font color to white. <br/><br/><img width="320" alt="Screenshot 2023-12-11 at 16 31 46" src="https://github.com/adaptlearning/adapt-contrib-vanilla/assets/11569678/1ae4baf5-903b-4ffe-b63b-8f4dc526338e"> | v5.5.0
-&nbsp; | `background` | Sets the background color of the targeted element to use the variable `@background` (default is black) and changes the font color to use the variable `@background-inverted` (default is white). These variables can be changed in the `_colors.less` file. | v5.5.0 
-&nbsp; | `white` | Sets the background color of the targeted element to white and changes the font color to black. | v9.8.3 
+&nbsp; | `background` | Sets the background color of the targeted element to use the variable `@background` (default is black) and changes the font color to use the variable `@background-inverted` (default is white). These variables can be changed in the `_colors.less` file. | v5.5.0
+&nbsp; | `white` | Sets the background color of the targeted element to white and changes the font color to black. | v9.8.3
 
 The following classes apply a solid background color to the **header** of a menu item, page, article, or block (the header title / subtitle / body / instruction area), without coloring the rest of the element. As of v9.37.0 the `header-color` mixin works on article and block headers; previously it was limited to menu and page headers.
 
-Base class | Chain classes | Description | Released 
---- | --- | --- | --- 
-`header-color` | &nbsp; | The first class of two required to apply a solid background color to the header element. Combine with one of the chain classes to apply the respective background color e.g. `header-color black`. Note: the chain class must be a predefined variable.<br><br>From v9.37.0 each chain class also has a prefixed variant e.g. `header-color header-black`. The prefixed variant can be safely combined with a `bg-color` class on the same article or block without the two conflicting.<br><br>The `header-color` mixin can be extended to include custom colors by adding another entry [here](https://github.com/adaptlearning/adapt-contrib-vanilla/blob/0ecf647639b818730b7c6da488dc815bfc6595ab/less/project/theme-common.less#L90). | menu/page: v5.2.0<br>article/block: v9.37.0 
-&nbsp; | `black` | Sets the background color of the header to black and changes the font color to white. <br/><br/><img width="320" alt="Screenshot 2023-12-11 at 16 33 08" src="https://github.com/adaptlearning/adapt-contrib-vanilla/assets/11569678/7336ff72-a7fc-47e9-81b1-6fc60961408d"> | v8.1.1 
-&nbsp; | `transparent-light` | Sets the background color of the header to transparent and changes the font color to `@font-color`. Useful for displaying text over a light background image. | v5.2.0 
-&nbsp; | `transparent-dark` | Sets the background color of the header to transparent and changes the font color to `@font-color-inverted`. Useful for displaying text over a dark background image. | v5.2.0 
-&nbsp; | `background` | Sets the background color of the header to use the variable `@background` (default is black) and changes the font color to use the variable `@background-inverted` (default is white). These variables can be changed in the `_colors.less` file. | v5.2.0 
+Base class | Chain classes | Description | Released
+--- | --- | --- | ---
+`header-color` | &nbsp; | The first class of two required to apply a solid background color to the header element. Combine with one of the chain classes to apply the respective background color e.g. `header-color black`. Note: the chain class must be a predefined variable.<br><br>From v9.37.0 each chain class also has a prefixed variant e.g. `header-color header-black`. The prefixed variant can be safely combined with a `bg-color` class on the same article or block without the two conflicting.<br><br>The `header-color` mixin can be extended to include custom colors by adding another entry [here](https://github.com/adaptlearning/adapt-contrib-vanilla/blob/0ecf647639b818730b7c6da488dc815bfc6595ab/less/project/theme-common.less#L90). | menu/page: v5.2.0<br>article/block: v9.37.0
+&nbsp; | `black` | Sets the background color of the header to black and changes the font color to white. <br/><br/><img width="320" alt="Screenshot 2023-12-11 at 16 33 08" src="https://github.com/adaptlearning/adapt-contrib-vanilla/assets/11569678/7336ff72-a7fc-47e9-81b1-6fc60961408d"> | v8.1.1
+&nbsp; | `transparent-light` | Sets the background color of the header to transparent and changes the font color to `@font-color`. Useful for displaying text over a light background image. | v5.2.0
+&nbsp; | `transparent-dark` | Sets the background color of the header to transparent and changes the font color to `@font-color-inverted`. Useful for displaying text over a dark background image. | v5.2.0
+&nbsp; | `background` | Sets the background color of the header to use the variable `@background` (default is black) and changes the font color to use the variable `@background-inverted` (default is white). These variables can be changed in the `_colors.less` file. | v5.2.0
 
 ## Content Object - contentObjects.json (Framework) / page (Authoring Tool)
 
 The following class target the contentObject's `_htmlClasses` property / **HTML Classes** text area. These classes exclusively target the page and should not affect the menu item.
 
-Class | Description | Released 
---- | --- | --- 
-`hide-nav-back-btn` | Hides the navigation back button on the page. | v5.0.0 
+Class | Description | Released
+--- | --- | ---
+`hide-nav-back-btn` | Hides the navigation back button on the page. | v5.0.0
 
 The following classes target the contentObject's `_classes` property / **Page Classes** text area.
 
-Class | Description | Released 
---- | --- | --- 
-`hide-page-header` | Hides the page header on the page. | v5.2.0 
+Class | Description | Released
+--- | --- | ---
+`hide-page-header` | Hides the page header on the page. | v5.2.0
 
 To apply a background color to the page header, use the `header-color` classes documented under [Global common classes](#global-common-classes).
 
@@ -51,37 +51,37 @@ The following classes can be applied to articles.
 
 The following classes can be applied to blocks.
 
-Class | Description | Released 
---- | ---  | --- 
-`reverse-desktop-order` | Reverses the visual layout of the components above the medium breakpoint (default is 760px). e.g. Left layout components would still render first in the DOM order but visually appear on the right-hand side above the medium breakpoint. The components would vertically stack as per the DOM order below the breakpoint. | v5.1.0 
-`extend-container` | Extend width of block to max page width (default is 1440px) This class is mutually exclusive with the `extend-content-container` and will take preference if combined. | v5.0.0 
-`extend-content-container` | Extend width of block to 70rem (default is 1120px). This class is mutually exclusive with the `extend-container`. | v5.5.0 
+Class | Description | Released
+--- | ---  | ---
+`reverse-desktop-order` | Reverses the visual layout of the components above the medium breakpoint (default is 760px). e.g. Left layout components would still render first in the DOM order but visually appear on the right-hand side above the medium breakpoint. The components would vertically stack as per the DOM order below the breakpoint. | v5.1.0
+`extend-container` | Extend width of block to max page width (default is 1440px) This class is mutually exclusive with the `extend-content-container` and will take preference if combined. | v5.0.0
+`extend-content-container` | Extend width of block to 70rem (default is 1120px). This class is mutually exclusive with the `extend-container`. | v5.5.0
 
 ## Component - components.json (Framework) / component (Authoring Tool)
 
 The following classes can be applied to components.
 
-Base class | Chain classes | Description | Released 
---- | --- | --- | --- 
-`comp-header-bg-color` | &nbsp; | The first class of two required to apply a solid background color to the component header specifically. Combine with one of the chain classes to apply the respective background color e.g. `comp-header-bg-color black`. Note: the chain class must be a predefined variable.<br><br>The `comp-header-bg-color` mixin can be extended to include custom colors by adding another entry [here](https://github.com/adaptlearning/adapt-contrib-vanilla/blob/cb5fc98607b042487566bab99daf4c784f5f2afd/less/project/theme-components.less#L9) | v6.1.0 
-&nbsp; | `black` | Sets the background color of the component header to black and changes the font color to white. <br/><br /><img width="320" alt="Screenshot 2023-12-11 at 16 26 37" src="https://github.com/adaptlearning/adapt-contrib-vanilla/assets/11569678/59f87efa-f247-4508-bf49-8307031ef94c"> | v6.1.0 
+Base class | Chain classes | Description | Released
+--- | --- | --- | ---
+`comp-header-bg-color` | &nbsp; | The first class of two required to apply a solid background color to the component header specifically. Combine with one of the chain classes to apply the respective background color e.g. `comp-header-bg-color black`. Note: the chain class must be a predefined variable.<br><br>The `comp-header-bg-color` mixin can be extended to include custom colors by adding another entry [here](https://github.com/adaptlearning/adapt-contrib-vanilla/blob/cb5fc98607b042487566bab99daf4c784f5f2afd/less/project/theme-components.less#L9) | v6.1.0
+&nbsp; | `black` | Sets the background color of the component header to black and changes the font color to white. <br/><br /><img width="320" alt="Screenshot 2023-12-11 at 16 26 37" src="https://github.com/adaptlearning/adapt-contrib-vanilla/assets/11569678/59f87efa-f247-4508-bf49-8307031ef94c"> | v6.1.0
 
 ### Media
 
 The following classes can only be applied to the Media component.
 
-Class | Description | Released 
---- | --- | --- 
-`invert-play-icon` | Inverts the media player play icon from white to black. | v5.2.0 
-`offset-media-controls` | Offset control bar to display underneath the video element instead of overlaid. Useful for videos which contain subtitles or text within the bottom area of the video frame. | v5.6.0 
+Class | Description | Released
+--- | --- | ---
+`invert-play-icon` | Inverts the media player play icon from white to black. | v5.2.0
+`offset-media-controls` | Offset control bar to display underneath the video element instead of overlaid. Useful for videos which contain subtitles or text within the bottom area of the video frame. | v5.6.0
 
 ### Narrative
 
 The following classes can only be applied to the Narrative component.
 
-Class | Description | Released 
---- | --- | --- 
-`items-are-full-width` | Increases the width of the narrative elements to 100% in desktop view. | Narrative v6.4.0 
+Class | Description | Released
+--- | --- | ---
+`items-are-full-width` | Increases the width of the narrative elements to 100% in desktop view. | Narrative v6.4.0
 
 ## Component Item
 
@@ -91,10 +91,10 @@ The following classes can be applied to component items.
 
 The following classes can only be applied to the Hotgraphic component item.
 
-Class | Description | Released 
---- | --- | --- 
-`hide-desktop-image` | Hide the hotgraphic pop up image on desktop. | Hotgraphic v5.0.0 
-`hide-popup-image` | Hide the hotgraphic pop up image for all screen sizes. | Hotgraphic v5.1.1 
+Class | Description | Released
+--- | --- | ---
+`hide-desktop-image` | Hide the hotgraphic pop up image on desktop. | Hotgraphic v5.0.0
+`hide-popup-image` | Hide the hotgraphic pop up image for all screen sizes. | Hotgraphic v5.1.1
 
 ## Columns
 
@@ -155,21 +155,20 @@ The column number assigned can be any value between 0 and 12. Combine with colum
 | [size] | Defines the screen size that the margin applies to (`sm`, `md`, `lg`, `xl`) |
 | [n] | Number of columns (0-12) the menu item/block/component is indented from the start or end |
 
-e.g.
+For example:
 
 `col-md-8 margin-start-md-2`
 
 In this example, a component displays at 100% below the medium breakpoint. On screens 760px and above, the component occupies 8 columns and is indented 2 columns from the start, leaving 2 columns of space on the end.
 
-
 ## Content
 
 The following classes should only be used within the content area of a component and not target the component itself.
 
-Class | Description | Released 
---- | --- | --- 
-`hide-on-desktop` | Wrap content with this custom class to hide content above the medium breakpoint. | v6.1.0 
-`hide-on-mobile` | Wrap content with this custom class to hide content below the medium breakpoint. | v6.1.0 
+Class | Description | Released
+--- | --- | ---
+`hide-on-desktop` | Wrap content with this custom class to hide content above the medium breakpoint. | v6.1.0
+`hide-on-mobile` | Wrap content with this custom class to hide content below the medium breakpoint. | v6.1.0
 `figure-quote` | Add to a `<figure>` element to apply the Vanilla quote styling - see the [semantic HTML](https://github.com/adaptlearning/adapt-contrib-vanilla/wiki/Semantic-HTML#figure-and-figcaption) wiki page for more information. | v9.0.0
 `aside-pull-quote` | Add to an `<aside>` element to apply the Vanilla pull quote styling. | v9.0.0
 `is-bold` | Applies a bold visual style to the wrapped text content. It is recommend to only apply this class to `<span>` elements | v9.0.0
