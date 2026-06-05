@@ -53,7 +53,7 @@ The following classes can be applied to blocks.
 
 Class&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Description | Released
 --- | ---  | ---
-`reverse-desktop-order` | Reverses the visual layout of the components above the medium breakpoint (default is 760px). e.g. Left layout components would still render first in the DOM order but visually appear on the right-hand side above the medium breakpoint. The components would vertically stack as per the DOM order below the breakpoint. | v5.1.0
+`reverse-desktop-order` | Reverses the visual layout of the components above the medium breakpoint (720px by default). e.g. Left layout components would still render first in the DOM order but visually appear on the right-hand side above the medium breakpoint. The components would vertically stack as per the DOM order below the breakpoint. | v5.1.0
 `extend-container` | Extend width of block to max page width (default is 1440px) This class is mutually exclusive with the `extend-content-container` and will take preference if combined. | v5.0.0
 `extend-content-container` | Extend width of block to 70rem (default is 1120px). This class is mutually exclusive with the `extend-container`. | v5.5.0
 
@@ -106,15 +106,18 @@ Column classes can be applied at **menu item**, **block**, or **component** leve
 
 Breakpoints are assigned from the smallest screen resolution to the widest until they reach the max content width value. Multiple column classes with different breakpoint selectors can be defined on a singular menu item (contentObject), block, or component to change the layout responsively. The column number assigned is configurable and can be any number between 1 and 12, with 12 equalling full width. The application of column classes overrides the component `_layout` (Framework) and left / right / full width (Authoring Tool) configuration. It is advisable for beginners not to exceed a combined total of 12 columns for all components within a block for each breakpoint.
 
+The breakpoint widths shown in the tables below are the framework defaults and are configurable per course, see [How breakpoints work](#how-breakpoints-work).
+
 > **Tip for Authoring Tool users:** Column classes can be applied in the AAT, however the AAT enforces a maximum of 2 components per block and the layout system only recognises three positions (`full`, `left`, `right`). This means block-level column layout is not currently supported in the AAT. Column classes are most useful in the AAT at **menu item** and **component** level (max 2 components per block). This is particularly effective for breaking up the default full-width or 50/50 layout — for example, staggering component widths to create more diverse layouts, or increasing text width alongside imagery.
 
-| Class&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Description | Released |
+In the examples below, the **trailing number** sets how many of the 12 available columns the element fills, applied at the listed breakpoint and above. A larger breakpoint class overrides a smaller one.
+
+| Class | Breakpoint (default min width) | Description |
 | --- | --- | --- |
-| `col-xs-8` | On screens ranging from 0px to 520px, the menu item/component fills 8 out of the 12 columns available. | Menu item: v9.3.0 / Component: v6.0.0 / Block: v9.33.0 |
-| `col-sm-8` | On screens ranging from 520px and above, the menu item/component fills 8 out of the 12 columns available. | Menu item: v9.3.0 / Component: v6.0.0 / Block: v9.33.0 |
-| `col-md-8` | On screens ranging from 760px and above, the menu item/component fills 8 out of the 12 columns available. | Menu item: v9.3.0 / Component: v6.0.0 / Block: v9.33.0 |
-| `col-lg-8` | On screens ranging from 900px and above, the menu item/component fills 8 out of the 12 columns available. | Menu item: v9.3.0 / Component: v6.0.0 / Block: v9.33.0 |
-| `col-xl-8` | On screens above 1440px, the menu item/component fills 8 out of the 12 columns available. | Menu item: v9.3.0 / Component: v6.0.0 / Block: v9.33.0 |
+| `col-sm-1` | small (0px) | Fills 1 of 12 columns (8%) |
+| `col-md-3` | medium (720px) | Fills 3 of 12 columns (25%) |
+| `col-lg-4` | large (960px) | Fills 4 of 12 columns (33%) |
+| `col-xl-6` | xlarge (1280px) | Fills 6 of 12 columns (50%) |
 
 `col-[size]-[n]`
 
@@ -123,11 +126,11 @@ Breakpoints are assigned from the smallest screen resolution to the widest until
 | [size] | Defines the screen size that the number of columns apply to |
 | [n] | Defines the number of columns the menu item/block/component will occupy |
 
-e.g.
+For example:
 
 `col-md-8 col-lg-4`
 
-In this example, a component would display at 100% below the medium breakpoint. On a screen size larger than 760px the component displays at a width of 8 columns or 66.66% (100% = 12 columns. 100/12 * 8 = 66.66%). On a screen size larger than 900px the larger column class will override the smaller column class and instead display the component with a width of 4 columns or 33.33%.
+In this example, a component would display at 100% below the medium breakpoint. At the medium breakpoint and above (720px by default) the component displays at a width of 8 columns or 66.66% (100% = 12 columns. 100/12 * 8 = 66.66%). At the large breakpoint and above (960px by default) the larger column class will override the smaller column class and instead display the component with a width of 4 columns or 33.33%.
 
 When applying column classes to a **block**, the optional article class `extend-container` can be added to the parent article to extend width of child blocks to max page width. See [Article](#article---articlesjson-framework--article-authoring-tool) for details.
 
@@ -135,18 +138,22 @@ When applying column classes to a **block**, the optional article class `extend-
 
 Column margin classes can be applied at **menu item**, **block**, or **component** level to offset (indent) an element from the start or end of its container, measured in columns. These are logical properties: `margin-start` indents from the left in LTR languages and from the right in RTL languages; `margin-end` is the inverse.
 
-The column number assigned can be any value between 0 and 12. Combine with column classes to create staggered or offset layouts (e.g. an 8-column component indented 2 columns from the start).
+The column number assigned can be any value between 0 and 12. Combine with column classes to create staggered or offset layouts (e.g. an 8-column component indented 2 columns from the start). All column margin classes were added in v9.18.0.
 
-| Class | Description | Released |
+The breakpoint widths below are the framework defaults and are configurable per course, see [How breakpoints work](#how-breakpoints-work).
+
+In the examples below, the **trailing number** sets how many columns the element is indented, applied at the listed breakpoint and above. `margin-start-*` indents from the start edge, `margin-end-*` from the end.
+
+| Class | Breakpoint (default min width) | Description |
 | --- | --- | --- |
-| `margin-start-sm-2` | On screens 520px and above, indents the menu item/block/component 2 columns from the start. | v9.18.0 |
-| `margin-start-md-2` | On screens 760px and above, indents the menu item/block/component 2 columns from the start. | v9.18.0 |
-| `margin-start-lg-2` | On screens 900px and above, indents the menu item/block/component 2 columns from the start. | v9.18.0 |
-| `margin-start-xl-2` | On screens above 1440px, indents the menu item/block/component 2 columns from the start. | v9.18.0 |
-| `margin-end-sm-2` | On screens 520px and above, indents the menu item/block/component 2 columns from the end. | v9.18.0 |
-| `margin-end-md-2` | On screens 760px and above, indents the menu item/block/component 2 columns from the end. | v9.18.0 |
-| `margin-end-lg-2` | On screens 900px and above, indents the menu item/block/component 2 columns from the end. | v9.18.0 |
-| `margin-end-xl-2` | On screens above 1440px, indents the menu item/block/component 2 columns from the end. | v9.18.0 |
+| `margin-start-sm-1` | small (0px) | Indents 1 column from the start |
+| `margin-start-md-2` | medium (720px) | Indents 2 columns from the start |
+| `margin-start-lg-3` | large (960px) | Indents 3 columns from the start |
+| `margin-start-xl-4` | xlarge (1280px) | Indents 4 columns from the start |
+| `margin-end-sm-1` | small (0px) | Indents 1 column from the end |
+| `margin-end-md-2` | medium (720px) | Indents 2 columns from the end |
+| `margin-end-lg-3` | large (960px) | Indents 3 columns from the end |
+| `margin-end-xl-4` | xlarge (1280px) | Indents 4 columns from the end |
 
 `margin-start-[size]-[n]` / `margin-end-[size]-[n]`
 
@@ -159,7 +166,7 @@ For example:
 
 `col-md-8 margin-start-md-2`
 
-In this example, a component displays at 100% below the medium breakpoint. On screens 760px and above, the component occupies 8 columns and is indented 2 columns from the start, leaving 2 columns of space on the end.
+In this example, a component displays at 100% below the medium breakpoint. At the medium breakpoint and above (720px by default), the component occupies 8 columns and is indented 2 columns from the start, leaving 2 columns of space on the end.
 
 ## Content
 
@@ -193,3 +200,9 @@ Alter text to be visually bold
 Alter text to be visually italicised
 
 `<span class='is-italic'>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</span>`
+
+## How breakpoints work
+
+Several Vanilla classes respond to screen width: the column and column-margin classes, plus `reverse-desktop-order`, `hide-on-desktop`, and `hide-on-mobile`. They use four named breakpoints, `small`, `medium`, `large`, and `xlarge`, each defined as a **minimum screen width**. A class targeting a breakpoint applies at that width and above, and a larger breakpoint overrides a smaller one.
+
+The pixel width of each breakpoint is set per course in `config.json` under `screenSize`, so the exact widths depend on your course. The current framework defaults are `small` 0px, `medium` 720px, `large` 960px, and `xlarge` 1280px. These defaults changed in [core v6.36.0](https://github.com/adaptlearning/adapt-contrib-core/releases/tag/v6.36.0) / [framework v5.31.2](https://github.com/adaptlearning/adapt_framework/releases/tag/v5.31.2); courses built on earlier versions may use different widths.
