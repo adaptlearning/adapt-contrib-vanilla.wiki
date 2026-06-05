@@ -45,7 +45,7 @@ The following classes can be applied to articles.
 
 | Class | Description | Released |
 | --- | --- | --- |
-| `extend-container` | Extend width of child blocks to max page width. Only required when used alongside block-level column classes for greater flexibility with page layout — see [Columns](#columns) for details. | tbc |
+| `extend-container` | Extend width of child blocks to max page width. Only required when used alongside block-level column classes for greater flexibility with page layout — see [Columns](#columns) for details. | v9.33.0 |
 
 ## Block - blocks.json (Framework) / block (Authoring Tool)
 
@@ -110,11 +110,11 @@ Breakpoints are assigned from the smallest screen resolution to the widest until
 
 | Class | Description | Released |
 | --- | --- | --- |
-| `col-xs-8` | On screens ranging from 0px to 520px, the menu item/component fills 8 out of the 12 columns available. | Menu item: v9.3.0 / Component: v6.0.0 / Block: tbc |
-| `col-sm-8` | On screens ranging from 520px and above, the menu item/component fills 8 out of the 12 columns available. | Menu item: v9.3.0 / Component: v6.0.0 / Block: tbc |
-| `col-md-8` | On screens ranging from 760px and above, the menu item/component fills 8 out of the 12 columns available. | Menu item: v9.3.0 / Component: v6.0.0 / Block: tbc |
-| `col-lg-8` | On screens ranging from 900px and above, the menu item/component fills 8 out of the 12 columns available. | Menu item: v9.3.0 / Component: v6.0.0 / Block: tbc |
-| `col-xl-8` | On screens above 1440px, the menu item/component fills 8 out of the 12 columns available. | Menu item: v9.3.0 / Component: v6.0.0 / Block: tbc |
+| `col-xs-8` | On screens ranging from 0px to 520px, the menu item/component fills 8 out of the 12 columns available. | Menu item: v9.3.0 / Component: v6.0.0 / Block: v9.33.0 |
+| `col-sm-8` | On screens ranging from 520px and above, the menu item/component fills 8 out of the 12 columns available. | Menu item: v9.3.0 / Component: v6.0.0 / Block: v9.33.0 |
+| `col-md-8` | On screens ranging from 760px and above, the menu item/component fills 8 out of the 12 columns available. | Menu item: v9.3.0 / Component: v6.0.0 / Block: v9.33.0 |
+| `col-lg-8` | On screens ranging from 900px and above, the menu item/component fills 8 out of the 12 columns available. | Menu item: v9.3.0 / Component: v6.0.0 / Block: v9.33.0 |
+| `col-xl-8` | On screens above 1440px, the menu item/component fills 8 out of the 12 columns available. | Menu item: v9.3.0 / Component: v6.0.0 / Block: v9.33.0 |
 
 `col-[size]-[n]`
 
