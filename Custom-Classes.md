@@ -4,7 +4,7 @@ The Vanilla theme comes with a host of custom classes that can be used to custom
 
 The following classes can be applied to contentObjects, articles, blocks, and components.
 
-Base class | Chain class | Description | Released
+Base&nbsp;class&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Chain&nbsp;class&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Description | Released
 --- | --- | --- | ---
 `bg-color` | &nbsp; | The first class of two required to apply a solid background color to the targeted element. Combine with one of the chain classes to apply the respective background color e.g. `bg-color black` or `bg-color background`. Note: the chain class must be a predefined variable.<br><br>From v9.37.0 each chain class also has a prefixed variant e.g. `bg-color bg-black`. The prefixed variant can be safely combined with a `header-color` class on the same article or block without the two conflicting.<br><br>Note: when applied to an article or block, `bg-color` cascades into child blocks and components, recoloring their titles and links to the inverted font color. Apply it to the most specific element you intend to style to avoid unexpected coloring of descendants. (The page header / menu area is unaffected; use `header-color` for that.)<br><br>The `bg-color` mixin can be extended to include custom colors by adding another entry [here](https://github.com/adaptlearning/adapt-contrib-vanilla/blob/0ecf647639b818730b7c6da488dc815bfc6595ab/less/project/theme-common.less#L10). | v5.5.0
 &nbsp; | `transparent-light` | Sets the background color of the targeted element to transparent and changes the font color to black. Useful for displaying text over a light background image. | v5.5.0
@@ -15,7 +15,7 @@ Base class | Chain class | Description | Released
 
 The following classes apply a solid background color to the **header** of a menu item, page, article, or block (the header title / subtitle / body / instruction area), without coloring the rest of the element. As of v9.37.0 the `header-color` mixin works on article and block headers; previously it was limited to menu and page headers.
 
-Base class | Chain classes | Description | Released
+Base&nbsp;class&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Chain&nbsp;classes&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Description | Released
 --- | --- | --- | ---
 `header-color` | &nbsp; | The first class of two required to apply a solid background color to the header element. Combine with one of the chain classes to apply the respective background color e.g. `header-color black`. Note: the chain class must be a predefined variable.<br><br>From v9.37.0 each chain class also has a prefixed variant e.g. `header-color header-black`. The prefixed variant can be safely combined with a `bg-color` class on the same article or block without the two conflicting.<br><br>The `header-color` mixin can be extended to include custom colors by adding another entry [here](https://github.com/adaptlearning/adapt-contrib-vanilla/blob/0ecf647639b818730b7c6da488dc815bfc6595ab/less/project/theme-common.less#L90). | menu/page: v5.2.0<br>article/block: v9.37.0
 &nbsp; | `black` | Sets the background color of the header to black and changes the font color to white. <br/><br/><img width="320" alt="Screenshot 2023-12-11 at 16 33 08" src="https://github.com/adaptlearning/adapt-contrib-vanilla/assets/11569678/7336ff72-a7fc-47e9-81b1-6fc60961408d"> | v8.1.1
@@ -43,7 +43,7 @@ To apply a background color to the page header, use the `header-color` classes d
 
 The following classes can be applied to articles.
 
-| Class | Description | Released |
+| Class&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Description | Released |
 | --- | --- | --- |
 | `extend-container` | Extend width of child blocks to max page width. Only required when used alongside block-level column classes for greater flexibility with page layout — see [Columns](#columns) for details. | v9.33.0 |
 
@@ -51,7 +51,7 @@ The following classes can be applied to articles.
 
 The following classes can be applied to blocks.
 
-Class | Description | Released
+Class&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Description | Released
 --- | ---  | ---
 `reverse-desktop-order` | Reverses the visual layout of the components above the medium breakpoint (default is 760px). e.g. Left layout components would still render first in the DOM order but visually appear on the right-hand side above the medium breakpoint. The components would vertically stack as per the DOM order below the breakpoint. | v5.1.0
 `extend-container` | Extend width of block to max page width (default is 1440px) This class is mutually exclusive with the `extend-content-container` and will take preference if combined. | v5.0.0
@@ -61,7 +61,7 @@ Class | Description | Released
 
 The following classes can be applied to components.
 
-Base class | Chain classes | Description | Released
+Base&nbsp;class&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Chain&nbsp;classes&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Description | Released
 --- | --- | --- | ---
 `comp-header-bg-color` | &nbsp; | The first class of two required to apply a solid background color to the component header specifically. Combine with one of the chain classes to apply the respective background color e.g. `comp-header-bg-color black`. Note: the chain class must be a predefined variable.<br><br>The `comp-header-bg-color` mixin can be extended to include custom colors by adding another entry [here](https://github.com/adaptlearning/adapt-contrib-vanilla/blob/cb5fc98607b042487566bab99daf4c784f5f2afd/less/project/theme-components.less#L9) | v6.1.0
 &nbsp; | `black` | Sets the background color of the component header to black and changes the font color to white. <br/><br /><img width="320" alt="Screenshot 2023-12-11 at 16 26 37" src="https://github.com/adaptlearning/adapt-contrib-vanilla/assets/11569678/59f87efa-f247-4508-bf49-8307031ef94c"> | v6.1.0
@@ -70,7 +70,7 @@ Base class | Chain classes | Description | Released
 
 The following classes can only be applied to the Media component.
 
-Class | Description | Released
+Class&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Description | Released
 --- | --- | ---
 `invert-play-icon` | Inverts the media player play icon from white to black. | v5.2.0
 `offset-media-controls` | Offset control bar to display underneath the video element instead of overlaid. Useful for videos which contain subtitles or text within the bottom area of the video frame. | v5.6.0
@@ -79,7 +79,7 @@ Class | Description | Released
 
 The following classes can only be applied to the Narrative component.
 
-Class | Description | Released
+Class&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Description | Released
 --- | --- | ---
 `items-are-full-width` | Increases the width of the narrative elements to 100% in desktop view. | Narrative v6.4.0
 
@@ -108,7 +108,7 @@ Breakpoints are assigned from the smallest screen resolution to the widest until
 
 > **Tip for Authoring Tool users:** Column classes can be applied in the AAT, however the AAT enforces a maximum of 2 components per block and the layout system only recognises three positions (`full`, `left`, `right`). This means block-level column layout is not currently supported in the AAT. Column classes are most useful in the AAT at **menu item** and **component** level (max 2 components per block). This is particularly effective for breaking up the default full-width or 50/50 layout — for example, staggering component widths to create more diverse layouts, or increasing text width alongside imagery.
 
-| Class | Description | Released |
+| Class&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Description | Released |
 | --- | --- | --- |
 | `col-xs-8` | On screens ranging from 0px to 520px, the menu item/component fills 8 out of the 12 columns available. | Menu item: v9.3.0 / Component: v6.0.0 / Block: v9.33.0 |
 | `col-sm-8` | On screens ranging from 520px and above, the menu item/component fills 8 out of the 12 columns available. | Menu item: v9.3.0 / Component: v6.0.0 / Block: v9.33.0 |
