@@ -134,8 +134,7 @@ For example:
 
 In this example, a component would display at 100% below the medium breakpoint.
 
-<img width="500" alt="full-width-100" src="https://github.com/user-attachments/assets/42dfedfb-d684-422a-9f2e-02a528194f95" />
-
+<img width="500" alt="full-width-100" src="https://github.com/user-attachments/assets/f38446b4-1997-4502-8e37-0298b09f0a6c" />
 
 At the medium breakpoint and above (720px by default), the component displays at a width of 8 columns or 66.66% (100% = 12 columns. 100/12 * 8 = 66.66%).
 
