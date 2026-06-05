@@ -106,7 +106,7 @@ Column classes can be applied at **menu item**, **block**, or **component** leve
 
 Breakpoints are assigned from the smallest screen resolution to the widest until they reach the max content width value. Multiple column classes with different breakpoint selectors can be defined on a singular menu item (contentObject), block, or component to change the layout responsively. The column number assigned is configurable and can be any number between 1 and 12, with 12 equalling full width. The application of column classes overrides the component `_layout` (Framework) and left / right / full width (Authoring Tool) configuration. It is advisable for beginners not to exceed a combined total of 12 columns for all components within a block for each breakpoint.
 
-<img width="500" alt="grid-12" src="https://github.com/user-attachments/assets/44c14e6c-ce56-41a9-9726-87b2f39fd5d2" />
+<img width="600" alt="grid-12" src="https://github.com/user-attachments/assets/44c14e6c-ce56-41a9-9726-87b2f39fd5d2" />
 
 The breakpoint widths shown in the tables below are the framework defaults and are configurable per course, see [How breakpoints work](#how-breakpoints-work).
 
@@ -134,15 +134,15 @@ For example:
 
 In this example, a component would display at 100% below the medium breakpoint.
 
-<img width="500" alt="full-width-100" src="https://github.com/user-attachments/assets/f38446b4-1997-4502-8e37-0298b09f0a6c" />
+<img width="600" alt="full-width-100" src="https://github.com/user-attachments/assets/f38446b4-1997-4502-8e37-0298b09f0a6c" />
 
 At the medium breakpoint and above (720px by default), the component displays at a width of 8 columns or 66.66% (100% = 12 columns. 100/12 * 8 = 66.66%).
 
-<img width="500" alt="col-md-8" src="https://github.com/user-attachments/assets/4f126f19-657c-4c37-8b35-9be4037d9764" />
+<img width="600" alt="col-md-8" src="https://github.com/user-attachments/assets/4f126f19-657c-4c37-8b35-9be4037d9764" />
 
 At the large breakpoint and above (960px by default) the larger column class will override the smaller column class and instead display the component with a width of 4 columns or 33.33%.
 
-<img width="500" alt="col-lg-4" src="https://github.com/user-attachments/assets/f860d5a1-88c8-458b-b3cc-57c582e06e96" />
+<img width="600" alt="col-lg-4" src="https://github.com/user-attachments/assets/f860d5a1-88c8-458b-b3cc-57c582e06e96" />
 
 When applying column classes to a **block**, the optional article class `extend-container` can be added to the parent article to extend width of child blocks to max page width. See [Article](#article---articlesjson-framework--article-authoring-tool) for details.
 
@@ -180,7 +180,7 @@ For example:
 
 In this example, a component displays at 100% below the medium breakpoint. At the medium breakpoint and above (720px by default), the component occupies 8 columns and is indented 2 columns from the start, leaving 2 columns of space on the end.
 
-<img width="500" alt="col-md-8_margin-start-md-2" src="https://github.com/user-attachments/assets/a3fbc610-e61a-4628-8114-3ae3747bc4b2" />
+<img width="600" alt="col-md-8_margin-start-md-2" src="https://github.com/user-attachments/assets/a3fbc610-e61a-4628-8114-3ae3747bc4b2" />
 
 ## Content
 
