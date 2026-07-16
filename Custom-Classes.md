@@ -6,7 +6,7 @@ The following classes can be applied to contentObjects, articles, blocks, and co
 
 Base&nbsp;class&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Chain&nbsp;class&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Description | Released
 --- | --- | --- | ---
-`bg-color` | &nbsp; | The first class of two required to apply a solid background color to the targeted element. Combine with one of the chain classes to apply the respective background color e.g. `bg-color black` or `bg-color background`. Note: the chain class must be a predefined variable.<br><br>From v9.37.0 each chain class also has a prefixed variant e.g. `bg-color bg-black`. The prefixed variant can be safely combined with a `header-color` class on the same article or block without the two conflicting.<br><br>Note: when applied to an article or block, `bg-color` cascades into child blocks and components, recoloring their titles and links to the inverted font color. Apply it to the most specific element you intend to style to avoid unexpected coloring of descendants. (The page header / menu area is unaffected; use `header-color` for that.)<br><br>The `bg-color` mixin can be extended to include custom colors by adding another entry [here](https://github.com/adaptlearning/adapt-contrib-vanilla/blob/0ecf647639b818730b7c6da488dc815bfc6595ab/less/project/theme-common.less#L10). | v5.5.0
+`bg-color` | &nbsp; | The first class of two required to apply a solid background color to the targeted element. Combine with one of the chain classes to apply the respective background color e.g. `bg-color black` or `bg-color background`. Note: the chain class must be a predefined variable.<br><br>From v9.37.0 each chain class also has a prefixed variant e.g. `bg-color bg-black`. The prefixed variant can be safely combined with a `header-color` class on the same article or block without the two conflicting.<br><br>Note: when applied to an article or block, `bg-color` cascades into child blocks and components, recoloring their titles and links to the inverted font color. Apply it to the most specific element you intend to style to avoid unexpected coloring of descendants. (The page header / menu area is unaffected; use `header-color` for that.)<br><br>The `bg-color` mixin can be extended to include custom colors by adding another entry in [theme-common.less](https://github.com/adaptlearning/adapt-contrib-vanilla/blob/0ecf647639b818730b7c6da488dc815bfc6595ab/less/project/theme-common.less#L10). | v5.5.0
 &nbsp; | `transparent-light` | Sets the background color of the targeted element to transparent and changes the font color to black. Useful for displaying text over a light background image. | v5.5.0
 &nbsp; | `transparent-dark` | Sets the background color of the targeted element to transparent and changes the font color to white. Useful for displaying text over a dark background image. | v5.5.0
 &nbsp; | `black` | Sets the background color of the targeted element to black and changes the font color to white. <br/><br/><img width="320" alt="Screenshot 2023-12-11 at 16 31 46" src="https://github.com/adaptlearning/adapt-contrib-vanilla/assets/11569678/1ae4baf5-903b-4ffe-b63b-8f4dc526338e"> | v5.5.0
@@ -17,7 +17,7 @@ The following classes apply a solid background color to the **header** of a menu
 
 Base&nbsp;class&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Chain&nbsp;classes&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Description | Released
 --- | --- | --- | ---
-`header-color` | &nbsp; | The first class of two required to apply a solid background color to the header element. Combine with one of the chain classes to apply the respective background color e.g. `header-color black`. Note: the chain class must be a predefined variable.<br><br>From v9.37.0 each chain class also has a prefixed variant e.g. `header-color header-black`. The prefixed variant can be safely combined with a `bg-color` class on the same article or block without the two conflicting.<br><br>The `header-color` mixin can be extended to include custom colors by adding another entry [here](https://github.com/adaptlearning/adapt-contrib-vanilla/blob/0ecf647639b818730b7c6da488dc815bfc6595ab/less/project/theme-common.less#L90). | menu/page: v5.2.0<br>article/block: v9.37.0
+`header-color` | &nbsp; | The first class of two required to apply a solid background color to the header element. Combine with one of the chain classes to apply the respective background color e.g. `header-color black`. Note: the chain class must be a predefined variable.<br><br>From v9.37.0 each chain class also has a prefixed variant e.g. `header-color header-black`. The prefixed variant can be safely combined with a `bg-color` class on the same article or block without the two conflicting.<br><br>The `header-color` mixin can be extended to include custom colors by adding another entry in [theme-common.less](https://github.com/adaptlearning/adapt-contrib-vanilla/blob/0ecf647639b818730b7c6da488dc815bfc6595ab/less/project/theme-common.less#L90). | menu/page: v5.2.0<br>article/block: v9.37.0
 &nbsp; | `black` | Sets the background color of the header to black and changes the font color to white. <br/><br/><img width="320" alt="Screenshot 2023-12-11 at 16 33 08" src="https://github.com/adaptlearning/adapt-contrib-vanilla/assets/11569678/7336ff72-a7fc-47e9-81b1-6fc60961408d"> | v8.1.1
 &nbsp; | `transparent-light` | Sets the background color of the header to transparent and changes the font color to `@font-color`. Useful for displaying text over a light background image. | v5.2.0
 &nbsp; | `transparent-dark` | Sets the background color of the header to transparent and changes the font color to `@font-color-inverted`. Useful for displaying text over a dark background image. | v5.2.0
@@ -25,7 +25,7 @@ Base&nbsp;class&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Chain&nbsp;cla
 
 ## Content Object - contentObjects.json (Framework) / page (Authoring Tool)
 
-The following class target the contentObject's `_htmlClasses` property / **HTML Classes** text area. These classes exclusively target the page and should not affect the menu item.
+The following class targets the contentObject's `_htmlClasses` property / **HTML Classes** text area. These classes exclusively target the page and should not affect the menu item.
 
 Class | Description | Released
 --- | --- | ---
@@ -63,7 +63,7 @@ The following classes can be applied to components.
 
 Base&nbsp;class&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Chain&nbsp;classes&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Description | Released
 --- | --- | --- | ---
-`comp-header-bg-color` | &nbsp; | The first class of two required to apply a solid background color to the component header specifically. Combine with one of the chain classes to apply the respective background color e.g. `comp-header-bg-color black`. Note: the chain class must be a predefined variable.<br><br>The `comp-header-bg-color` mixin can be extended to include custom colors by adding another entry [here](https://github.com/adaptlearning/adapt-contrib-vanilla/blob/cb5fc98607b042487566bab99daf4c784f5f2afd/less/project/theme-components.less#L9) | v6.1.0
+`comp-header-bg-color` | &nbsp; | The first class of two required to apply a solid background color to the component header specifically. Combine with one of the chain classes to apply the respective background color e.g. `comp-header-bg-color black`. Note: the chain class must be a predefined variable.<br><br>The `comp-header-bg-color` mixin can be extended to include custom colors by adding another entry in [theme-components.less](https://github.com/adaptlearning/adapt-contrib-vanilla/blob/cb5fc98607b042487566bab99daf4c784f5f2afd/less/project/theme-components.less#L9) | v6.1.0
 &nbsp; | `black` | Sets the background color of the component header to black and changes the font color to white. <br/><br /><img width="320" alt="Screenshot 2023-12-11 at 16 26 37" src="https://github.com/adaptlearning/adapt-contrib-vanilla/assets/11569678/59f87efa-f247-4508-bf49-8307031ef94c"> | v6.1.0
 
 ### Media
@@ -190,12 +190,18 @@ Class | Description | Released
 --- | --- | ---
 `hide-on-desktop` | Wrap content with this custom class to hide content above the medium breakpoint. | v6.1.0
 `hide-on-mobile` | Wrap content with this custom class to hide content below the medium breakpoint. | v6.1.0
+`hide-on-small` | Wrap content with this custom class to hide it only at the small screen size. The `hide-on-*` size classes align with the `_screenSize` names in `config.json` and each hides its content at that one size only. Stack them to hide across a range, e.g. `class='hide-on-small hide-on-medium'`. | v9.38.0
+`hide-on-medium` | Wrap content with this custom class to hide it only at the medium screen size. | v9.38.0
+`hide-on-large` | Wrap content with this custom class to hide it only at the large screen size. | v9.38.0
+`hide-on-xlarge` | Wrap content with this custom class to hide it only at the xlarge screen size. | v9.38.0
 `figure-quote` | Add to a `<figure>` element to apply the Vanilla quote styling - see the [semantic HTML](https://github.com/adaptlearning/adapt-contrib-vanilla/wiki/Semantic-HTML#figure-and-figcaption) wiki page for more information. | v9.0.0
 `aside-pull-quote` | Add to an `<aside>` element to apply the Vanilla pull quote styling. | v9.0.0
 `is-bold` | Applies a bold visual style to the wrapped text content. It is recommend to only apply this class to `<span>` elements | v9.0.0
 `is-italic` | Applies an italic visual style to the wrapped text content. It is recommend to only apply this class to `<span>` elements | v9.0.0
 
 ### Hide examples
+
+**Legacy classes** (`hide-on-mobile` / `hide-on-desktop`)
 
 Hide text content below the medium breakpoint
 
@@ -204,6 +210,16 @@ Hide text content below the medium breakpoint
 Hide text content above the medium breakpoint
 
 `Lorem ipsum dolor sit amet, consectetur adipiscing elit.<span class='hide-on-desktop'>Sed magna nibh, blandit id nibh eu, laoreet consequat nunc.</span>`
+
+**Per-size classes** (v9.38.0+)
+
+Hide text content below the medium breakpoint (small screen size, 0–719px by default)
+
+`<span class='hide-on-small'>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</span>Sed magna nibh, blandit id nibh eu, laoreet consequat nunc.`
+
+Hide text content above the medium breakpoint (medium, large, and xlarge screen sizes, 720px and above by default)
+
+`Lorem ipsum dolor sit amet, consectetur adipiscing elit.<span class='hide-on-medium hide-on-large hide-on-xlarge'>Sed magna nibh, blandit id nibh eu, laoreet consequat nunc.</span>`
 
 ### Visual style examples
 
@@ -217,6 +233,8 @@ Alter text to be visually italicised
 
 ## How breakpoints work
 
-Several Vanilla classes respond to screen width: the column and column-margin classes, plus `reverse-desktop-order`, `hide-on-desktop`, and `hide-on-mobile`. They use four named breakpoints, `small`, `medium`, `large`, and `xlarge`, each defined as a **minimum screen width**. A class targeting a breakpoint applies at that width and above, and a larger breakpoint overrides a smaller one.
+Several Vanilla classes respond to screen width: the column and column-margin classes, plus `reverse-desktop-order`, `hide-on-desktop`, `hide-on-mobile`, and the per-size `hide-on-small` / `hide-on-medium` / `hide-on-large` / `hide-on-xlarge` classes. They use four named breakpoints, `small`, `medium`, `large`, and `xlarge`, each defined as a **minimum screen width**.
+
+Most of these classes apply at their target width **and above**, with a larger breakpoint overriding a smaller one. The exception is the per-size `hide-on-*` classes (`hide-on-small`, `hide-on-medium`, `hide-on-large`, `hide-on-xlarge`), which apply at **only** their one screen size — because only a single `size-*` class is active on the page at a time. Stack them to cover a range of sizes.
 
 The pixel width of each breakpoint is set per course in `config.json` under `screenSize`, so the exact widths depend on your course. The current framework defaults are `small` 0px, `medium` 720px, `large` 960px, and `xlarge` 1280px. These defaults changed in [core v6.36.0](https://github.com/adaptlearning/adapt-contrib-core/releases/tag/v6.36.0) / [framework v5.31.2](https://github.com/adaptlearning/adapt_framework/releases/tag/v5.31.2); courses built on earlier versions may use different widths.
