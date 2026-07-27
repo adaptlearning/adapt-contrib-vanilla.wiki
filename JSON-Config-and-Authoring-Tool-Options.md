@@ -6,11 +6,15 @@ Alongside [Custom Classes](https://github.com/adaptlearning/adapt-contrib-vanill
 
 ### Favicon
 
-`_favIcon` (object): Configure the favicon displayed in browser tabs and bookmarks.
+`_favIcon` (object): Configure the favicon displayed in browser tabs, bookmarks, and on mobile devices when learners add the course to their home screen.
+
+`_src` is required. If it is empty, no icons are added at all — `_svg` and `_appleTouch` are only applied alongside it.
 
 Name | Value | Released
 --- | --- | ---
-`_src` (string) | Path to favicon image (PNG recommended). Used in browser tabs, bookmarks, and as fallback for Apple touch icon. Use 32 x 32 PNG for browser tabs, or 180 x 180 PNG if also serving as Apple touch icon fallback. Path is relative to *src* folder (e.g., *course/en/images/favicon.png*). | v9.6.0
+`_src` (string) | Path to base favicon image (PNG recommended). Used in browser tabs, bookmarks, and as fallback for the Apple touch icon. Use 32 x 32 PNG if a separate `_appleTouch` icon is set, otherwise use 180 x 180 PNG as it also serves as the Apple touch icon. Path is relative to *src* folder (e.g., *course/en/images/favicon.png*). | v9.6.0
+`_svg` (string) | Optional path to a vector favicon. Added as `<link rel="icon" type="image/svg+xml">` before `_src`, so modern browsers prefer it and render a sharper icon at any size. SVG only. Path is relative to *src* folder (e.g., *course/en/images/favicon.svg*). | v9.39.0
+`_appleTouch` (string) | Optional path to a dedicated icon for iOS home screens, added as `<link rel="apple-touch-icon">`. PNG only, 180 x 180 recommended. If empty, `_src` is used. Path is relative to *src* folder (e.g., *course/en/images/favicon-180.png*). | v9.39.0
 
 ### Global text alignment
 
@@ -113,7 +117,9 @@ The [example.json](https://github.com/adaptlearning/adapt-contrib-vanilla/blob/m
 ```json
 "_vanilla": {
   "_favIcon": {
-    "_src": "course/en/images/favicon.png"
+    "_src": "course/en/images/favicon.png",
+    "_svg": "course/en/images/favicon.svg",
+    "_appleTouch": "course/en/images/favicon-180.png"
   }
 }
 ```
